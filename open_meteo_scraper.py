@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""
-Open Meteo Weather Scraper
-
-Standalone scraper that collects historical observations and forecasts
-for Australian cities using the Open Meteo API. Stores data as JSON
-(latest) and monthly Parquet (archive).
-"""
 
 import json
 import time
@@ -17,7 +10,6 @@ import pandas as pd
 import requests_cache
 from retry_requests import retry
 
-# ─── Configuration ───────────────────────────────────────────────────────────
 
 CITIES = [
     "Melbourne", "Sydney", "Brisbane", "Adelaide",
@@ -37,7 +29,7 @@ HOURLY_VARS = [
     "sunshine_duration",
 ]
 
-# Additional vars only available in the forecast API (not archive)
+
 FORECAST_EXTRA_HOURLY_VARS = [
     "precipitation_probability",
 ]
@@ -57,16 +49,15 @@ OBS_ARCHIVE_DIR = OBS_DIR / "archive"
 FORECAST_DIR = BASE_DIR / "forecasts"
 FORECAST_ARCHIVE_DIR = FORECAST_DIR / "archive"
 
-# Archive API chunk size (days) to stay within API limits
+
 CHUNK_DAYS = 90
 
-# Delay between city requests (seconds) to respect rate limits
+
 REQUEST_DELAY = 1.0
 
-# ─── Setup ───────────────────────────────────────────────────────────────────
 
 def setup_client():
-    """Create an Open Meteo API client with caching and retry."""
+
     cache_session = requests_cache.CachedSession(
         ".openmeteo_cache", expire_after=3600
     )
@@ -80,7 +71,6 @@ def ensure_dirs():
         d.mkdir(parents=True, exist_ok=True)
 
 
-# ─── Geocoding ───────────────────────────────────────────────────────────────
 
 def load_geocode_cache() -> dict:
     if GEOCODE_CACHE_PATH.exists():
@@ -136,8 +126,6 @@ def geocode_all_cities(cities: list) -> dict:
 
     return cache
 
-
-# ─── Data Fetching ───────────────────────────────────────────────────────────
 
 def api_call_with_rate_limit(client, url, params, max_retries=5):
     """Make an API call with rate-limit retry logic."""
@@ -254,12 +242,10 @@ def fetch_forecast(client, lat: float, lon: float) -> tuple:
     return hourly_df, daily_df
 
 
-# ─── Storage ─────────────────────────────────────────────────────────────────
-
 def save_json(df: pd.DataFrame, filepath: Path):
     """Save a DataFrame as JSON."""
     filepath.parent.mkdir(parents=True, exist_ok=True)
-    # Convert timestamps to strings for JSON serialization
+
     out = df.copy()
     for col in out.select_dtypes(include=["datetime64[ns, UTC]", "datetime64[ns]"]).columns:
         out[col] = out[col].astype(str)
@@ -274,7 +260,7 @@ def save_to_parquet(df: pd.DataFrame, archive_dir: Path, dedup_cols: list):
 
     archive_dir.mkdir(parents=True, exist_ok=True)
 
-    # Group by year-month
+
     df = df.copy()
     df["_ym"] = df["time"].dt.tz_localize(None).dt.to_period("M")
 
@@ -303,7 +289,7 @@ def get_last_observation_date(city: str, archive_dir: Path) -> str | None:
     if not parquet_files:
         return None
 
-    # Check the most recent file
+
     df = pd.read_parquet(parquet_files[-1])
     if "city" in df.columns:
         city_data = df[df["city"] == city]
@@ -319,7 +305,6 @@ def get_last_observation_date(city: str, archive_dir: Path) -> str | None:
     return pd.Timestamp(last_time).strftime("%Y-%m-%d")
 
 
-# ─── Main ────────────────────────────────────────────────────────────────────
 
 def main():
     print("=" * 60)
@@ -329,20 +314,20 @@ def main():
     ensure_dirs()
     client = setup_client()
 
-    # Geocode
+
     print("\n[1/3] Geocoding cities...")
     geo = geocode_all_cities(CITIES)
 
     yesterday = (datetime.now(timezone.utc) - timedelta(days=1)).strftime("%Y-%m-%d")
 
-    # Observations
+
     print("\n[2/3] Fetching historical observations...")
     for city in CITIES:
         info = geo[city]
         lat, lon = info["latitude"], info["longitude"]
         print(f"\n  {city} ({lat}, {lon})")
 
-        # Determine start date
+
         last_date = get_last_observation_date(city, OBS_ARCHIVE_DIR)
         if last_date:
             start_date = last_date
@@ -358,13 +343,13 @@ def main():
 
         obs_df["city"] = city
 
-        # Save latest JSON (last 7 days of available data)
+
         latest_time = obs_df["time"].max()
         cutoff = latest_time - timedelta(days=7)
         recent_df = obs_df[obs_df["time"] >= cutoff]
         save_json(recent_df, OBS_DIR / f"{city}.json")
 
-        # Save to parquet archive
+
         save_to_parquet(obs_df, OBS_ARCHIVE_DIR, dedup_cols=["city", "time"])
 
         time.sleep(REQUEST_DELAY)
