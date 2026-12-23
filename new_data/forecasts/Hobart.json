@@ -102,7 +102,7 @@
       "visibility": 14160.0,
       "uv_index": 0.6999999881,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 99.0,
+      "precipitation_probability": 100.0,
       "city": "Hobart"
     },
     {
@@ -123,7 +123,7 @@
       "visibility": 21300.0,
       "uv_index": 0.75,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 96.0,
+      "precipitation_probability": 100.0,
       "city": "Hobart"
     },
     {
@@ -144,7 +144,7 @@
       "visibility": 16960.0,
       "uv_index": 1.3999999762,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 88.0,
+      "precipitation_probability": 94.0,
       "city": "Hobart"
     },
     {
@@ -163,9 +163,9 @@
       "wind_direction_10m": 192.395401001,
       "wind_gusts_10m": 43.1999969482,
       "visibility": 43900.0,
-      "uv_index": 1.75,
+      "uv_index": 1.6499999762,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 70.0,
+      "precipitation_probability": 72.0,
       "city": "Hobart"
     },
     {
@@ -184,9 +184,9 @@
       "wind_direction_10m": 195.7672424316,
       "wind_gusts_10m": 42.1199989319,
       "visibility": 43720.0,
-      "uv_index": 0.6499999762,
+      "uv_index": 0.6999999881,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 47.0,
+      "precipitation_probability": 42.0,
       "city": "Hobart"
     },
     {
@@ -205,9 +205,9 @@
       "wind_direction_10m": 201.9296417236,
       "wind_gusts_10m": 39.9599990845,
       "visibility": 43500.0,
-      "uv_index": 0.5,
+      "uv_index": 0.5500000119,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 27.0,
+      "precipitation_probability": 18.0,
       "city": "Hobart"
     },
     {
@@ -226,9 +226,9 @@
       "wind_direction_10m": 200.0453338623,
       "wind_gusts_10m": 37.4399986267,
       "visibility": 43380.0,
-      "uv_index": 0.1000000015,
+      "uv_index": 0.0500000007,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 14.0,
+      "precipitation_probability": 7.0,
       "city": "Hobart"
     },
     {
@@ -249,7 +249,7 @@
       "visibility": 39160.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 6.0,
+      "precipitation_probability": 3.0,
       "city": "Hobart"
     },
     {
@@ -436,7 +436,7 @@
       "wind_direction_10m": 300.4654541016,
       "wind_gusts_10m": 16.1999988556,
       "visibility": 42520.0,
-      "uv_index": 0.200000003,
+      "uv_index": 0.25,
       "sunshine_duration": 0.0,
       "precipitation_probability": 0.0,
       "city": "Hobart"
@@ -457,7 +457,7 @@
       "wind_direction_10m": 249.7750549316,
       "wind_gusts_10m": 14.3999996185,
       "visibility": 42360.0,
-      "uv_index": 0.6000000238,
+      "uv_index": 0.5,
       "sunshine_duration": 0.0,
       "precipitation_probability": 0.0,
       "city": "Hobart"
@@ -478,9 +478,9 @@
       "wind_direction_10m": 191.7250823975,
       "wind_gusts_10m": 28.0799999237,
       "visibility": 42240.0,
-      "uv_index": 1.5499999523,
+      "uv_index": 1.6000000238,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 5.0,
+      "precipitation_probability": 6.0,
       "city": "Hobart"
     },
     {
@@ -499,9 +499,9 @@
       "wind_direction_10m": 200.4329071045,
       "wind_gusts_10m": 28.0799999237,
       "visibility": 45860.0,
-      "uv_index": 5.0999999046,
+      "uv_index": 4.8000001907,
       "sunshine_duration": 3054.9565429688,
-      "precipitation_probability": 12.0,
+      "precipitation_probability": 13.0,
       "city": "Hobart"
     },
     {
@@ -520,9 +520,9 @@
       "wind_direction_10m": 207.5971984863,
       "wind_gusts_10m": 27.359998703,
       "visibility": 45800.0,
-      "uv_index": 6.5,
+      "uv_index": 6.5999999046,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 16.0,
+      "precipitation_probability": 18.0,
       "city": "Hobart"
     },
     {
@@ -543,7 +543,7 @@
       "visibility": 49920.0,
       "uv_index": 8.0500001907,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 14.0,
+      "precipitation_probability": 17.0,
       "city": "Hobart"
     },
     {
@@ -562,9 +562,9 @@
       "wind_direction_10m": 156.9486694336,
       "wind_gusts_10m": 27.359998703,
       "visibility": 49900.0,
-      "uv_index": 8.75,
+      "uv_index": 8.8000001907,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 10.0,
+      "precipitation_probability": 14.0,
       "city": "Hobart"
     },
     {
@@ -585,7 +585,7 @@
       "visibility": 49920.0,
       "uv_index": 8.8999996185,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 6.0,
+      "precipitation_probability": 10.0,
       "city": "Hobart"
     },
     {
@@ -604,9 +604,9 @@
       "wind_direction_10m": 125.8034362793,
       "wind_gusts_10m": 37.4399986267,
       "visibility": 45660.0,
-      "uv_index": 8.3500003815,
+      "uv_index": 8.3999996185,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 4.0,
+      "precipitation_probability": 6.0,
       "city": "Hobart"
     },
     {
@@ -625,7 +625,7 @@
       "wind_direction_10m": 120.8465194702,
       "wind_gusts_10m": 40.3199996948,
       "visibility": 42000.0,
-      "uv_index": 7.25,
+      "uv_index": 7.3000001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 3.0,
       "city": "Hobart"
@@ -648,7 +648,7 @@
       "visibility": 41980.0,
       "uv_index": 5.5999999046,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 2.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -667,9 +667,9 @@
       "wind_direction_10m": 131.7602081299,
       "wind_gusts_10m": 40.3199996948,
       "visibility": 41980.0,
-      "uv_index": 3.7000000477,
+      "uv_index": 3.9500000477,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 1.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -961,7 +961,7 @@
       "wind_direction_10m": 19.9831981659,
       "wind_gusts_10m": 10.7999992371,
       "visibility": 5780.0,
-      "uv_index": 1.7000000477,
+      "uv_index": 1.75,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Hobart"
@@ -1045,7 +1045,7 @@
       "wind_direction_10m": 113.7820358276,
       "wind_gusts_10m": 33.8399963379,
       "visibility": 16360.0,
-      "uv_index": 8.0500001907,
+      "uv_index": 8.1000003815,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Hobart"
@@ -1131,7 +1131,7 @@
       "visibility": 37840.0,
       "uv_index": 7.3000001907,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 1.0,
+      "precipitation_probability": 2.0,
       "city": "Hobart"
     },
     {
@@ -1194,7 +1194,7 @@
       "visibility": 41800.0,
       "uv_index": 2.25,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 2.0,
+      "precipitation_probability": 1.0,
       "city": "Hobart"
     },
     {
@@ -1215,7 +1215,7 @@
       "visibility": 35660.0,
       "uv_index": 0.8999999762,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 2.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -1236,7 +1236,7 @@
       "visibility": 37820.0,
       "uv_index": 0.150000006,
       "sunshine_duration": 1523.9968261719,
-      "precipitation_probability": 3.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -1257,7 +1257,7 @@
       "visibility": 37800.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 5.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -1278,7 +1278,7 @@
       "visibility": 37800.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 6.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -1299,7 +1299,7 @@
       "visibility": 33020.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 6.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -1320,7 +1320,7 @@
       "visibility": 25980.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 5.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -1341,7 +1341,7 @@
       "visibility": 28480.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 6.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -1362,7 +1362,7 @@
       "visibility": 28440.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 9.0,
+      "precipitation_probability": 1.0,
       "city": "Hobart"
     },
     {
@@ -1383,7 +1383,7 @@
       "visibility": 26160.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 13.0,
+      "precipitation_probability": 1.0,
       "city": "Hobart"
     },
     {
@@ -1404,7 +1404,7 @@
       "visibility": 32760.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 16.0,
+      "precipitation_probability": 2.0,
       "city": "Hobart"
     },
     {
@@ -1425,7 +1425,7 @@
       "visibility": 29740.0,
       "uv_index": 0.0500000007,
       "sunshine_duration": 233.4766540527,
-      "precipitation_probability": 19.0,
+      "precipitation_probability": 2.0,
       "city": "Hobart"
     },
     {
@@ -1444,9 +1444,9 @@
       "wind_direction_10m": 86.9872817993,
       "wind_gusts_10m": 10.7999992371,
       "visibility": 32980.0,
-      "uv_index": 0.4499999881,
+      "uv_index": 0.5,
       "sunshine_duration": 3589.6369628906,
-      "precipitation_probability": 21.0,
+      "precipitation_probability": 2.0,
       "city": "Hobart"
     },
     {
@@ -1465,9 +1465,9 @@
       "wind_direction_10m": 90.0,
       "wind_gusts_10m": 15.4800004959,
       "visibility": 19100.0,
-      "uv_index": 1.5,
+      "uv_index": 1.25,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 22.0,
+      "precipitation_probability": 2.0,
       "city": "Hobart"
     },
     {
@@ -1486,9 +1486,9 @@
       "wind_direction_10m": 83.8299255371,
       "wind_gusts_10m": 19.4400005341,
       "visibility": 20540.0,
-      "uv_index": 2.5999999046,
+      "uv_index": 1.3500000238,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 23.0,
+      "precipitation_probability": 3.0,
       "city": "Hobart"
     },
     {
@@ -1507,9 +1507,9 @@
       "wind_direction_10m": 74.2487640381,
       "wind_gusts_10m": 21.9599990845,
       "visibility": 41700.0,
-      "uv_index": 2.6500000954,
+      "uv_index": 1.9500000477,
       "sunshine_duration": 361.564666748,
-      "precipitation_probability": 24.0,
+      "precipitation_probability": 5.0,
       "city": "Hobart"
     },
     {
@@ -1528,9 +1528,9 @@
       "wind_direction_10m": 71.5649642944,
       "wind_gusts_10m": 22.6800003052,
       "visibility": 41680.0,
-      "uv_index": 5.5,
+      "uv_index": 3.9500000477,
       "sunshine_duration": 2343.5771484375,
-      "precipitation_probability": 22.0,
+      "precipitation_probability": 6.0,
       "city": "Hobart"
     },
     {
@@ -1549,9 +1549,9 @@
       "wind_direction_10m": 96.6324234009,
       "wind_gusts_10m": 24.4799995422,
       "visibility": 45320.0,
-      "uv_index": 8.0,
+      "uv_index": 7.9499998093,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 17.0,
+      "precipitation_probability": 5.0,
       "city": "Hobart"
     },
     {
@@ -1570,9 +1570,9 @@
       "wind_direction_10m": 116.1309432983,
       "wind_gusts_10m": 30.5999984741,
       "visibility": 45320.0,
-      "uv_index": 8.8000001907,
+      "uv_index": 8.6999998093,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 9.0,
+      "precipitation_probability": 2.0,
       "city": "Hobart"
     },
     {
@@ -1591,9 +1591,9 @@
       "wind_direction_10m": 109.2496185303,
       "wind_gusts_10m": 34.9199981689,
       "visibility": 45300.0,
-      "uv_index": 8.3999996185,
+      "uv_index": 8.8999996185,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 4.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -1612,9 +1612,9 @@
       "wind_direction_10m": 90.763885498,
       "wind_gusts_10m": 37.7999992371,
       "visibility": 45300.0,
-      "uv_index": 7.8000001907,
+      "uv_index": 7.8499999046,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 3.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -1633,9 +1633,9 @@
       "wind_direction_10m": 75.4110412598,
       "wind_gusts_10m": 38.5199966431,
       "visibility": 45280.0,
-      "uv_index": 7.3000001907,
+      "uv_index": 6.6500000954,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 3.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -1654,9 +1654,9 @@
       "wind_direction_10m": 72.3497924805,
       "wind_gusts_10m": 37.4399986267,
       "visibility": 45280.0,
-      "uv_index": 5.75,
+      "uv_index": 5.5500001907,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 4.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -1675,9 +1675,9 @@
       "wind_direction_10m": 73.5595474243,
       "wind_gusts_10m": 34.5600013733,
       "visibility": 41640.0,
-      "uv_index": 4.0,
+      "uv_index": 3.9000000954,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 4.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -1696,9 +1696,9 @@
       "wind_direction_10m": 69.1021575928,
       "wind_gusts_10m": 31.3199977875,
       "visibility": 41640.0,
-      "uv_index": 2.25,
+      "uv_index": 2.2000000477,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 5.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -1717,9 +1717,9 @@
       "wind_direction_10m": 70.3460845947,
       "wind_gusts_10m": 27.7199993134,
       "visibility": 41620.0,
-      "uv_index": 0.8999999762,
+      "uv_index": 0.8500000238,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 6.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -1738,9 +1738,9 @@
       "wind_direction_10m": 60.2552070618,
       "wind_gusts_10m": 20.8800010681,
       "visibility": 37660.0,
-      "uv_index": 0.150000006,
+      "uv_index": 0.1000000015,
       "sunshine_duration": 1544.6362304688,
-      "precipitation_probability": 8.0,
+      "precipitation_probability": 1.0,
       "city": "Hobart"
     },
     {
@@ -1761,7 +1761,7 @@
       "visibility": 37660.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 11.0,
+      "precipitation_probability": 3.0,
       "city": "Hobart"
     },
     {
@@ -1782,7 +1782,7 @@
       "visibility": 16560.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 14.0,
+      "precipitation_probability": 6.0,
       "city": "Hobart"
     },
     {
@@ -1803,7 +1803,7 @@
       "visibility": 21060.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 17.0,
+      "precipitation_probability": 9.0,
       "city": "Hobart"
     },
     {
@@ -1824,7 +1824,7 @@
       "visibility": 32880.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 19.0,
+      "precipitation_probability": 13.0,
       "city": "Hobart"
     },
     {
@@ -1845,7 +1845,7 @@
       "visibility": 29640.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 20.0,
+      "precipitation_probability": 16.0,
       "city": "Hobart"
     },
     {
@@ -1866,7 +1866,7 @@
       "visibility": 23180.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 18.0,
+      "precipitation_probability": 17.0,
       "city": "Hobart"
     },
     {
@@ -1908,7 +1908,7 @@
       "visibility": 27560.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 14.0,
+      "precipitation_probability": 16.0,
       "city": "Hobart"
     },
     {
@@ -1929,7 +1929,7 @@
       "visibility": 29320.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 15.0,
+      "precipitation_probability": 16.0,
       "city": "Hobart"
     },
     {
@@ -1948,9 +1948,9 @@
       "wind_direction_10m": 355.2364501953,
       "wind_gusts_10m": 8.6400003433,
       "visibility": 31100.0,
-      "uv_index": 0.150000006,
+      "uv_index": 0.5,
       "sunshine_duration": 1425.3500976562,
-      "precipitation_probability": 18.0,
+      "precipitation_probability": 16.0,
       "city": "Hobart"
     },
     {
@@ -1969,9 +1969,9 @@
       "wind_direction_10m": 26.5649852753,
       "wind_gusts_10m": 9.720000267,
       "visibility": 32860.0,
-      "uv_index": 0.4499999881,
+      "uv_index": 1.6000000238,
       "sunshine_duration": 2832.9943847656,
-      "precipitation_probability": 20.0,
+      "precipitation_probability": 16.0,
       "city": "Hobart"
     },
     {
@@ -1990,9 +1990,9 @@
       "wind_direction_10m": 61.3896446228,
       "wind_gusts_10m": 11.5199995041,
       "visibility": 35820.0,
-      "uv_index": 1.1000000238,
+      "uv_index": 1.4500000477,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 19.0,
+      "precipitation_probability": 14.0,
       "city": "Hobart"
     },
     {
@@ -2011,9 +2011,9 @@
       "wind_direction_10m": 86.6336135864,
       "wind_gusts_10m": 13.6799993515,
       "visibility": 38800.0,
-      "uv_index": 3.4500000477,
+      "uv_index": 1.1499999762,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 16.0,
+      "precipitation_probability": 11.0,
       "city": "Hobart"
     },
     {
@@ -2032,9 +2032,9 @@
       "wind_direction_10m": 106.9275970459,
       "wind_gusts_10m": 16.5599994659,
       "visibility": 41760.0,
-      "uv_index": 4.9499998093,
+      "uv_index": 2.75,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 16.0,
+      "precipitation_probability": 10.0,
       "city": "Hobart"
     },
     {
@@ -2053,9 +2053,9 @@
       "wind_direction_10m": 122.7352218628,
       "wind_gusts_10m": 20.5199985504,
       "visibility": 27960.0,
-      "uv_index": 5.25,
+      "uv_index": 4.4499998093,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 21.0,
+      "precipitation_probability": 12.0,
       "city": "Hobart"
     },
     {
@@ -2074,9 +2074,9 @@
       "wind_direction_10m": 135.0001068115,
       "wind_gusts_10m": 25.1999988556,
       "visibility": 14180.0,
-      "uv_index": 8.1000003815,
+      "uv_index": 6.0500001907,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 28.0,
+      "precipitation_probability": 16.0,
       "city": "Hobart"
     },
     {
@@ -2095,9 +2095,9 @@
       "wind_direction_10m": 141.4993286133,
       "wind_gusts_10m": 29.5199985504,
       "visibility": 380.0,
-      "uv_index": 8.6999998093,
+      "uv_index": 8.25,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 33.0,
+      "precipitation_probability": 20.0,
       "city": "Hobart"
     },
     {
@@ -2116,9 +2116,9 @@
       "wind_direction_10m": 144.8657226562,
       "wind_gusts_10m": 32.7600021362,
       "visibility": 2500.0,
-      "uv_index": 7.4000000954,
+      "uv_index": 8.0500001907,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 36.0,
+      "precipitation_probability": 23.0,
       "city": "Hobart"
     },
     {
@@ -2137,9 +2137,9 @@
       "wind_direction_10m": 147.1714630127,
       "wind_gusts_10m": 35.6399993896,
       "visibility": 4640.0,
-      "uv_index": 7.0999999046,
+      "uv_index": 6.8499999046,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 37.0,
+      "precipitation_probability": 25.0,
       "city": "Hobart"
     },
     {
@@ -2158,9 +2158,9 @@
       "wind_direction_10m": 149.4208526611,
       "wind_gusts_10m": 37.4399986267,
       "visibility": 6760.0,
-      "uv_index": 4.4499998093,
+      "uv_index": 5.0500001907,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 37.0,
+      "precipitation_probability": 25.0,
       "city": "Hobart"
     },
     {
@@ -2179,9 +2179,9 @@
       "wind_direction_10m": 152.7447509766,
       "wind_gusts_10m": 38.1599998474,
       "visibility": 6140.0,
-      "uv_index": 2.25,
+      "uv_index": 3.4500000477,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 34.0,
+      "precipitation_probability": 22.0,
       "city": "Hobart"
     },
     {
@@ -2200,9 +2200,9 @@
       "wind_direction_10m": 156.124710083,
       "wind_gusts_10m": 38.1599998474,
       "visibility": 5520.0,
-      "uv_index": 0.5,
+      "uv_index": 1.5,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 30.0,
+      "precipitation_probability": 16.0,
       "city": "Hobart"
     },
     {
@@ -2221,9 +2221,9 @@
       "wind_direction_10m": 158.749420166,
       "wind_gusts_10m": 36.719997406,
       "visibility": 4900.0,
-      "uv_index": 0.0500000007,
+      "uv_index": 0.6000000238,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 25.0,
+      "precipitation_probability": 12.0,
       "city": "Hobart"
     },
     {
@@ -2242,9 +2242,9 @@
       "wind_direction_10m": 158.6820220947,
       "wind_gusts_10m": 33.8399963379,
       "visibility": 5760.0,
-      "uv_index": 0.0,
+      "uv_index": 0.0500000007,
       "sunshine_duration": 1167.5037841797,
-      "precipitation_probability": 20.0,
+      "precipitation_probability": 10.0,
       "city": "Hobart"
     },
     {
@@ -2265,7 +2265,7 @@
       "visibility": 6600.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 15.0,
+      "precipitation_probability": 9.0,
       "city": "Hobart"
     },
     {
@@ -2286,7 +2286,7 @@
       "visibility": 7460.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 10.0,
+      "precipitation_probability": 8.0,
       "city": "Hobart"
     },
     {
@@ -2307,7 +2307,7 @@
       "visibility": 9080.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 6.0,
+      "precipitation_probability": 5.0,
       "city": "Hobart"
     },
     {
@@ -2391,7 +2391,7 @@
       "visibility": 15340.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 1.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -2412,7 +2412,7 @@
       "visibility": 16840.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 2.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -2433,7 +2433,7 @@
       "visibility": 16600.0,
       "uv_index": 0.0500000007,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 1.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -2473,7 +2473,7 @@
       "wind_direction_10m": 119.4757995605,
       "wind_gusts_10m": 13.3199996948,
       "visibility": 16120.0,
-      "uv_index": 1.6499999762,
+      "uv_index": 1.7000000477,
       "sunshine_duration": 0.0,
       "precipitation_probability": 0.0,
       "city": "Hobart"
@@ -2496,7 +2496,7 @@
       "visibility": 18180.0,
       "uv_index": 3.2999999523,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 3.0,
+      "precipitation_probability": 2.0,
       "city": "Hobart"
     },
     {
@@ -2517,7 +2517,7 @@
       "visibility": 20260.0,
       "uv_index": 5.0999999046,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 6.0,
+      "precipitation_probability": 5.0,
       "city": "Hobart"
     },
     {
@@ -2538,7 +2538,7 @@
       "visibility": 22320.0,
       "uv_index": 6.75,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 8.0,
+      "precipitation_probability": 6.0,
       "city": "Hobart"
     },
     {
@@ -2557,9 +2557,9 @@
       "wind_direction_10m": 123.2749023438,
       "wind_gusts_10m": 21.9599990845,
       "visibility": 27120.0,
-      "uv_index": 8.1499996185,
+      "uv_index": 8.0500001907,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 6.0,
+      "precipitation_probability": 5.0,
       "city": "Hobart"
     },
     {
@@ -2580,7 +2580,7 @@
       "visibility": 31940.0,
       "uv_index": 8.8000001907,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 3.0,
+      "precipitation_probability": 4.0,
       "city": "Hobart"
     },
     {
@@ -2599,9 +2599,9 @@
       "wind_direction_10m": 137.7792358398,
       "wind_gusts_10m": 36.3600006104,
       "visibility": 36740.0,
-      "uv_index": 8.8500003815,
+      "uv_index": 8.9499998093,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 0.0,
+      "precipitation_probability": 2.0,
       "city": "Hobart"
     },
     {
@@ -2620,9 +2620,9 @@
       "wind_direction_10m": 141.0090026855,
       "wind_gusts_10m": 39.2399978638,
       "visibility": 36680.0,
-      "uv_index": 8.5,
+      "uv_index": 8.4499998093,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 0.0,
+      "precipitation_probability": 1.0,
       "city": "Hobart"
     },
     {
@@ -2641,7 +2641,7 @@
       "wind_direction_10m": 144.619644165,
       "wind_gusts_10m": 40.6800003052,
       "visibility": 36600.0,
-      "uv_index": 7.3499999046,
+      "uv_index": 7.3000001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Hobart"
@@ -2662,7 +2662,7 @@
       "wind_direction_10m": 148.7995452881,
       "wind_gusts_10m": 41.0399971008,
       "visibility": 36540.0,
-      "uv_index": 5.75,
+      "uv_index": 5.8000001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Hobart"
@@ -2874,7 +2874,7 @@
       "visibility": 8400.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 1.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -2895,7 +2895,7 @@
       "visibility": 7740.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 3.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -2916,7 +2916,7 @@
       "visibility": 7080.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 4.0,
+      "precipitation_probability": 0.0,
       "city": "Hobart"
     },
     {
@@ -2937,7 +2937,7 @@
       "visibility": 17420.0,
       "uv_index": 0.0,
       "sunshine_duration": 146.8862609863,
-      "precipitation_probability": 4.0,
+      "precipitation_probability": 2.0,
       "city": "Hobart"
     },
     {
@@ -2956,9 +2956,9 @@
       "wind_direction_10m": 332.8787841797,
       "wind_gusts_10m": 22.6800003052,
       "visibility": 27760.0,
-      "uv_index": 0.6499999762,
+      "uv_index": 0.6000000238,
       "sunshine_duration": 3559.3054199219,
-      "precipitation_probability": 3.0,
+      "precipitation_probability": 4.0,
       "city": "Hobart"
     },
     {
@@ -2977,9 +2977,9 @@
       "wind_direction_10m": 332.447265625,
       "wind_gusts_10m": 25.9199981689,
       "visibility": 38100.0,
-      "uv_index": 1.9500000477,
+      "uv_index": 1.8999999762,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 3.0,
+      "precipitation_probability": 6.0,
       "city": "Hobart"
     },
     {
@@ -2998,9 +2998,9 @@
       "wind_direction_10m": 347.4711914062,
       "wind_gusts_10m": 21.5999984741,
       "visibility": 42180.0,
-      "uv_index": 3.5499999523,
+      "uv_index": 3.5999999046,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 3.0,
+      "precipitation_probability": 7.0,
       "city": "Hobart"
     },
     {
@@ -3019,9 +3019,9 @@
       "wind_direction_10m": 348.6900939941,
       "wind_gusts_10m": 24.4799995422,
       "visibility": 46260.0,
-      "uv_index": 5.0999999046,
+      "uv_index": 5.1999998093,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 4.0,
+      "precipitation_probability": 7.0,
       "city": "Hobart"
     },
     {
@@ -3040,9 +3040,9 @@
       "wind_direction_10m": 349.9194641113,
       "wind_gusts_10m": 27.7199993134,
       "visibility": 50340.0,
-      "uv_index": 6.5500001907,
+      "uv_index": 6.75,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 6.0,
+      "precipitation_probability": 8.0,
       "city": "Hobart"
     },
     {
@@ -3061,9 +3061,9 @@
       "wind_direction_10m": 351.7241821289,
       "wind_gusts_10m": 32.0399971008,
       "visibility": 52500.0,
-      "uv_index": 8.1999998093,
+      "uv_index": 8.6000003815,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 9.0,
+      "precipitation_probability": 12.0,
       "city": "Hobart"
     },
     {
@@ -3082,9 +3082,9 @@
       "wind_direction_10m": 354.1227111816,
       "wind_gusts_10m": 37.4399986267,
       "visibility": 54680.0,
-      "uv_index": 8.8500003815,
+      "uv_index": 8.9499998093,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 13.0,
+      "precipitation_probability": 16.0,
       "city": "Hobart"
     },
     {
@@ -3103,9 +3103,9 @@
       "wind_direction_10m": 355.8654174805,
       "wind_gusts_10m": 42.8399963379,
       "visibility": 56840.0,
-      "uv_index": 8.8999996185,
+      "uv_index": 8.3999996185,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 17.0,
+      "precipitation_probability": 21.0,
       "city": "Hobart"
     },
     {
@@ -3124,9 +3124,9 @@
       "wind_direction_10m": 356.4605102539,
       "wind_gusts_10m": 48.5999984741,
       "visibility": 59000.0,
-      "uv_index": 8.4499998093,
+      "uv_index": 6.5500001907,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 21.0,
+      "precipitation_probability": 26.0,
       "city": "Hobart"
     },
     {
@@ -3145,9 +3145,9 @@
       "wind_direction_10m": 355.7242431641,
       "wind_gusts_10m": 52.9199981689,
       "visibility": 61180.0,
-      "uv_index": 7.3000001907,
+      "uv_index": 5.5500001907,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 25.0,
+      "precipitation_probability": 30.0,
       "city": "Hobart"
     },
     {
@@ -3166,9 +3166,9 @@
       "wind_direction_10m": 354.2894897461,
       "wind_gusts_10m": 55.7999992371,
       "visibility": 63340.0,
-      "uv_index": 5.6999998093,
+      "uv_index": 4.5500001907,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 29.0,
+      "precipitation_probability": 33.0,
       "city": "Hobart"
     },
     {
@@ -3187,9 +3187,9 @@
       "wind_direction_10m": 350.2724914551,
       "wind_gusts_10m": 56.5199966431,
       "visibility": 60740.0,
-      "uv_index": 3.8499999046,
+      "uv_index": 3.5499999523,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 32.0,
+      "precipitation_probability": 34.0,
       "city": "Hobart"
     },
     {
@@ -3208,9 +3208,9 @@
       "wind_direction_10m": 343.8106994629,
       "wind_gusts_10m": 55.7999992371,
       "visibility": 58140.0,
-      "uv_index": 2.4000000954,
+      "uv_index": 2.2999999523,
       "sunshine_duration": 3096.2358398438,
-      "precipitation_probability": 34.0,
+      "precipitation_probability": 33.0,
       "city": "Hobart"
     },
     {
@@ -3231,7 +3231,7 @@
       "visibility": 55540.0,
       "uv_index": 1.1000000238,
       "sunshine_duration": 1655.5911865234,
-      "precipitation_probability": 35.0,
+      "precipitation_probability": 32.0,
       "city": "Hobart"
     },
     {
@@ -3252,7 +3252,7 @@
       "visibility": 52920.0,
       "uv_index": 0.150000006,
       "sunshine_duration": 8.6735200882,
-      "precipitation_probability": 36.0,
+      "precipitation_probability": 31.0,
       "city": "Hobart"
     },
     {
@@ -3273,7 +3273,7 @@
       "visibility": 50320.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 37.0,
+      "precipitation_probability": 29.0,
       "city": "Hobart"
     },
     {
@@ -3294,7 +3294,7 @@
       "visibility": 47720.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 37.0,
+      "precipitation_probability": 27.0,
       "city": "Hobart"
     },
     {
@@ -3315,7 +3315,7 @@
       "visibility": 46500.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 36.0,
+      "precipitation_probability": 26.0,
       "city": "Hobart"
     },
     {
@@ -3336,7 +3336,7 @@
       "visibility": 45260.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 34.0,
+      "precipitation_probability": 25.0,
       "city": "Hobart"
     },
     {
@@ -3357,7 +3357,7 @@
       "visibility": 44040.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 32.0,
+      "precipitation_probability": 25.0,
       "city": "Hobart"
     },
     {
@@ -3378,7 +3378,7 @@
       "visibility": 42820.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 30.0,
+      "precipitation_probability": 25.0,
       "city": "Hobart"
     },
     {
@@ -3399,7 +3399,7 @@
       "visibility": 41580.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 28.0,
+      "precipitation_probability": 25.0,
       "city": "Hobart"
     },
     {
@@ -3420,7 +3420,7 @@
       "visibility": 40360.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 27.0,
+      "precipitation_probability": 25.0,
       "city": "Hobart"
     },
     {
@@ -3441,7 +3441,7 @@
       "visibility": 42380.0,
       "uv_index": 0.0,
       "sunshine_duration": 119.8961486816,
-      "precipitation_probability": 27.0,
+      "precipitation_probability": 26.0,
       "city": "Hobart"
     },
     {
@@ -3460,9 +3460,9 @@
       "wind_direction_10m": 315.4657592773,
       "wind_gusts_10m": 56.1599998474,
       "visibility": 44420.0,
-      "uv_index": 0.4499999881,
+      "uv_index": 0.6000000238,
       "sunshine_duration": 3542.9736328125,
-      "precipitation_probability": 27.0,
+      "precipitation_probability": 26.0,
       "city": "Hobart"
     },
     {
@@ -3481,7 +3481,7 @@
       "wind_direction_10m": 315.0000915527,
       "wind_gusts_10m": 57.9599990845,
       "visibility": 46440.0,
-      "uv_index": 1.2000000477,
+      "uv_index": 1.7999999523,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 27.0,
       "city": "Hobart"
@@ -3502,9 +3502,9 @@
       "wind_direction_10m": 314.3098144531,
       "wind_gusts_10m": 60.1200027466,
       "visibility": 48460.0,
-      "uv_index": 1.7999999523,
+      "uv_index": 3.25,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 27.0,
+      "precipitation_probability": 28.0,
       "city": "Hobart"
     },
     {
@@ -3523,7 +3523,7 @@
       "wind_direction_10m": 314.0710449219,
       "wind_gusts_10m": 62.2799949646,
       "visibility": 50500.0,
-      "uv_index": 2.2000000477,
+      "uv_index": 4.3000001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 28.0,
       "city": "Hobart"
@@ -3538,7 +3538,7 @@
       "rain_sum": 3.5999999046,
       "wind_speed_10m_max": 22.0637702942,
       "wind_gusts_10m_max": 55.7999992371,
-      "uv_index_max": 5.0999999046,
+      "uv_index_max": 4.8000001907,
       "sunrise": 0,
       "sunset": 0,
       "city": "Hobart"
@@ -3577,7 +3577,7 @@
       "rain_sum": 0.0,
       "wind_speed_10m_max": 13.5777759552,
       "wind_gusts_10m_max": 38.5199966431,
-      "uv_index_max": 8.8000001907,
+      "uv_index_max": 8.8999996185,
       "sunrise": 0,
       "sunset": 0,
       "city": "Hobart"
@@ -3590,7 +3590,7 @@
       "rain_sum": 0.0,
       "wind_speed_10m_max": 13.7990865707,
       "wind_gusts_10m_max": 38.1599998474,
-      "uv_index_max": 8.6999998093,
+      "uv_index_max": 8.25,
       "sunrise": 0,
       "sunset": 0,
       "city": "Hobart"
@@ -3603,7 +3603,7 @@
       "rain_sum": 0.0,
       "wind_speed_10m_max": 15.2331476212,
       "wind_gusts_10m_max": 41.3999977112,
-      "uv_index_max": 8.8500003815,
+      "uv_index_max": 8.9499998093,
       "sunrise": 0,
       "sunset": 0,
       "city": "Hobart"
@@ -3616,7 +3616,7 @@
       "rain_sum": 0.0,
       "wind_speed_10m_max": 23.5497512817,
       "wind_gusts_10m_max": 62.2799949646,
-      "uv_index_max": 8.8999996185,
+      "uv_index_max": 8.9499998093,
       "sunrise": 0,
       "sunset": 0,
       "city": "Hobart"
