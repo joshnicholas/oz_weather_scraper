@@ -37,7 +37,7 @@
       "wind_direction_10m": 184.7635498047,
       "wind_gusts_10m": 37.0799980164,
       "visibility": 7720.0,
-      "uv_index": 1.8500000238,
+      "uv_index": 1.5499999523,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 26.0,
       "city": "Sydney"
@@ -58,7 +58,7 @@
       "wind_direction_10m": 177.6863250732,
       "wind_gusts_10m": 41.7600021362,
       "visibility": 3900.0,
-      "uv_index": 1.1499999762,
+      "uv_index": 1.3999999762,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 63.0,
       "city": "Sydney"
@@ -79,7 +79,7 @@
       "wind_direction_10m": 183.6083984375,
       "wind_gusts_10m": 49.6800003052,
       "visibility": 3400.0,
-      "uv_index": 1.6000000238,
+      "uv_index": 6.5999999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 90.0,
       "city": "Sydney"
@@ -100,7 +100,7 @@
       "wind_direction_10m": 200.695526123,
       "wind_gusts_10m": 59.7599983215,
       "visibility": 2960.0,
-      "uv_index": 1.3500000238,
+      "uv_index": 1.8500000238,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 100.0,
       "city": "Sydney"
@@ -121,7 +121,7 @@
       "wind_direction_10m": 199.3979034424,
       "wind_gusts_10m": 66.2399978638,
       "visibility": 4100.0,
-      "uv_index": 5.5500001907,
+      "uv_index": 3.4500000477,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 100.0,
       "city": "Sydney"
@@ -142,7 +142,7 @@
       "wind_direction_10m": 202.7510070801,
       "wind_gusts_10m": 70.1999969482,
       "visibility": 6260.0,
-      "uv_index": 4.5500001907,
+      "uv_index": 3.75,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 100.0,
       "city": "Sydney"
@@ -163,7 +163,7 @@
       "wind_direction_10m": 213.4861907959,
       "wind_gusts_10m": 68.7600021362,
       "visibility": 4100.0,
-      "uv_index": 0.400000006,
+      "uv_index": 0.349999994,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 99.0,
       "city": "Sydney"
@@ -184,7 +184,7 @@
       "wind_direction_10m": 218.4373321533,
       "wind_gusts_10m": 64.0799942017,
       "visibility": 2560.0,
-      "uv_index": 0.3000000119,
+      "uv_index": 0.200000003,
       "sunshine_duration": 1168.4418945312,
       "precipitation_probability": 96.0,
       "city": "Sydney"
@@ -478,7 +478,7 @@
       "wind_direction_10m": 180.7707366943,
       "wind_gusts_10m": 87.4799957275,
       "visibility": 3300.0,
-      "uv_index": 0.400000006,
+      "uv_index": 0.5500000119,
       "sunshine_duration": 2069.6105957031,
       "precipitation_probability": 100.0,
       "city": "Sydney"
@@ -499,7 +499,7 @@
       "wind_direction_10m": 173.7581787109,
       "wind_gusts_10m": 86.3999938965,
       "visibility": 2520.0,
-      "uv_index": 0.5,
+      "uv_index": 0.1000000015,
       "sunshine_duration": 0.0,
       "precipitation_probability": 100.0,
       "city": "Sydney"
@@ -520,7 +520,7 @@
       "wind_direction_10m": 178.7054290771,
       "wind_gusts_10m": 79.1999969482,
       "visibility": 2460.0,
-      "uv_index": 1.5,
+      "uv_index": 1.4500000477,
       "sunshine_duration": 142.5286254883,
       "precipitation_probability": 100.0,
       "city": "Sydney"
@@ -541,7 +541,7 @@
       "wind_direction_10m": 178.1035308838,
       "wind_gusts_10m": 70.1999969482,
       "visibility": 3640.0,
-      "uv_index": 0.5,
+      "uv_index": 0.8999999762,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 100.0,
       "city": "Sydney"
@@ -562,7 +562,7 @@
       "wind_direction_10m": 181.8475646973,
       "wind_gusts_10m": 63.7200012207,
       "visibility": 3060.0,
-      "uv_index": 0.6499999762,
+      "uv_index": 3.9500000477,
       "sunshine_duration": 2868.9790039062,
       "precipitation_probability": 100.0,
       "city": "Sydney"
@@ -583,7 +583,7 @@
       "wind_direction_10m": 172.3836364746,
       "wind_gusts_10m": 65.8799972534,
       "visibility": 2600.0,
-      "uv_index": 0.8000000119,
+      "uv_index": 5.5,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 100.0,
       "city": "Sydney"
@@ -604,7 +604,7 @@
       "wind_direction_10m": 166.6074829102,
       "wind_gusts_10m": 76.6799926758,
       "visibility": 2400.0,
-      "uv_index": 4.5,
+      "uv_index": 3.9000000954,
       "sunshine_duration": 2354.6340332031,
       "precipitation_probability": 100.0,
       "city": "Sydney"
@@ -625,7 +625,7 @@
       "wind_direction_10m": 184.996673584,
       "wind_gusts_10m": 69.8399963379,
       "visibility": 3520.0,
-      "uv_index": 0.25,
+      "uv_index": 6.8499999046,
       "sunshine_duration": 0.0,
       "precipitation_probability": 100.0,
       "city": "Sydney"
@@ -646,7 +646,7 @@
       "wind_direction_10m": 192.1770935059,
       "wind_gusts_10m": 78.8399963379,
       "visibility": 4780.0,
-      "uv_index": 0.4499999881,
+      "uv_index": 4.1500000954,
       "sunshine_duration": 256.3748779297,
       "precipitation_probability": 100.0,
       "city": "Sydney"
@@ -667,7 +667,7 @@
       "wind_direction_10m": 194.116973877,
       "wind_gusts_10m": 79.1999969482,
       "visibility": 4700.0,
-      "uv_index": 0.6499999762,
+      "uv_index": 0.4499999881,
       "sunshine_duration": 190.9258880615,
       "precipitation_probability": 97.0,
       "city": "Sydney"
@@ -688,7 +688,7 @@
       "wind_direction_10m": 191.9565582275,
       "wind_gusts_10m": 67.3199996948,
       "visibility": 6980.0,
-      "uv_index": 0.1000000015,
+      "uv_index": 0.349999994,
       "sunshine_duration": 0.0,
       "precipitation_probability": 93.0,
       "city": "Sydney"
@@ -982,7 +982,7 @@
       "wind_direction_10m": 348.8571472168,
       "wind_gusts_10m": 28.4400005341,
       "visibility": 31400.0,
-      "uv_index": 3.5,
+      "uv_index": 0.349999994,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 17.0,
       "city": "Sydney"
@@ -1003,7 +1003,7 @@
       "wind_direction_10m": 350.8112182617,
       "wind_gusts_10m": 31.3199977875,
       "visibility": 34400.0,
-      "uv_index": 5.1500000954,
+      "uv_index": 0.6999999881,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 13.0,
       "city": "Sydney"
@@ -1024,7 +1024,7 @@
       "wind_direction_10m": 18.7414417267,
       "wind_gusts_10m": 29.8799991608,
       "visibility": 34420.0,
-      "uv_index": 6.9000000954,
+      "uv_index": 2.25,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 14.0,
       "city": "Sydney"
@@ -1045,7 +1045,7 @@
       "wind_direction_10m": 52.016456604,
       "wind_gusts_10m": 38.8800010681,
       "visibility": 7540.0,
-      "uv_index": 7.9499998093,
+      "uv_index": 0.9499999881,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 21.0,
       "city": "Sydney"
@@ -1066,7 +1066,7 @@
       "wind_direction_10m": 60.1135635376,
       "wind_gusts_10m": 45.719997406,
       "visibility": 9080.0,
-      "uv_index": 8.8500003815,
+      "uv_index": 6.25,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 31.0,
       "city": "Sydney"
@@ -1087,7 +1087,7 @@
       "wind_direction_10m": 66.0375137329,
       "wind_gusts_10m": 43.1999969482,
       "visibility": 12160.0,
-      "uv_index": 8.3000001907,
+      "uv_index": 8.75,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 41.0,
       "city": "Sydney"
@@ -1108,7 +1108,7 @@
       "wind_direction_10m": 63.6819801331,
       "wind_gusts_10m": 43.1999969482,
       "visibility": 12680.0,
-      "uv_index": 7.8499999046,
+      "uv_index": 7.0500001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 50.0,
       "city": "Sydney"
@@ -1129,7 +1129,7 @@
       "wind_direction_10m": 62.0206184387,
       "wind_gusts_10m": 48.2399978638,
       "visibility": 9200.0,
-      "uv_index": 4.5,
+      "uv_index": 5.9499998093,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 58.0,
       "city": "Sydney"
@@ -1150,7 +1150,7 @@
       "wind_direction_10m": 53.3542556763,
       "wind_gusts_10m": 43.9199981689,
       "visibility": 10660.0,
-      "uv_index": 3.9000000954,
+      "uv_index": 4.6999998093,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 61.0,
       "city": "Sydney"
@@ -1192,7 +1192,7 @@
       "wind_direction_10m": 21.3706951141,
       "wind_gusts_10m": 31.3199977875,
       "visibility": 3760.0,
-      "uv_index": 1.5,
+      "uv_index": 1.1000000238,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 50.0,
       "city": "Sydney"
@@ -1213,7 +1213,7 @@
       "wind_direction_10m": 32.005355835,
       "wind_gusts_10m": 30.2399978638,
       "visibility": 5620.0,
-      "uv_index": 0.349999994,
+      "uv_index": 0.150000006,
       "sunshine_duration": 362.8208007812,
       "precipitation_probability": 41.0,
       "city": "Sydney"
@@ -1444,7 +1444,7 @@
       "wind_direction_10m": 347.0053710938,
       "wind_gusts_10m": 13.6799993515,
       "visibility": 24900.0,
-      "uv_index": 0.4499999881,
+      "uv_index": 0.400000006,
       "sunshine_duration": 3263.751953125,
       "precipitation_probability": 3.0,
       "city": "Sydney"
@@ -1465,7 +1465,7 @@
       "wind_direction_10m": 333.4350280762,
       "wind_gusts_10m": 14.3999996185,
       "visibility": 28420.0,
-      "uv_index": 1.6499999762,
+      "uv_index": 1.3500000238,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 4.0,
       "city": "Sydney"
@@ -1486,7 +1486,7 @@
       "wind_direction_10m": 334.3590393066,
       "wind_gusts_10m": 15.1199989319,
       "visibility": 31560.0,
-      "uv_index": 3.4500000477,
+      "uv_index": 3.5499999523,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 2.0,
       "city": "Sydney"
@@ -1507,7 +1507,7 @@
       "wind_direction_10m": 6.3401002884,
       "wind_gusts_10m": 16.1999988556,
       "visibility": 34580.0,
-      "uv_index": 5.5,
+      "uv_index": 5.5500001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Sydney"
@@ -1570,7 +1570,7 @@
       "wind_direction_10m": 50.648273468,
       "wind_gusts_10m": 29.5199985504,
       "visibility": 7980.0,
-      "uv_index": 2.3499999046,
+      "uv_index": 8.6999998093,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 27.0,
       "city": "Sydney"
@@ -1591,7 +1591,7 @@
       "wind_direction_10m": 58.7816619873,
       "wind_gusts_10m": 34.5600013733,
       "visibility": 26940.0,
-      "uv_index": 9.3500003815,
+      "uv_index": 2.0499999523,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 39.0,
       "city": "Sydney"
@@ -1612,7 +1612,7 @@
       "wind_direction_10m": 51.340171814,
       "wind_gusts_10m": 34.9199981689,
       "visibility": 10520.0,
-      "uv_index": 3.25,
+      "uv_index": 1.1000000238,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 48.0,
       "city": "Sydney"
@@ -1633,7 +1633,7 @@
       "wind_direction_10m": 38.7459869385,
       "wind_gusts_10m": 41.0399971008,
       "visibility": 18440.0,
-      "uv_index": 6.8499999046,
+      "uv_index": 3.5,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 54.0,
       "city": "Sydney"
@@ -1654,7 +1654,7 @@
       "wind_direction_10m": 30.1734428406,
       "wind_gusts_10m": 43.5600013733,
       "visibility": 8540.0,
-      "uv_index": 2.0,
+      "uv_index": 5.0500001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 53.0,
       "city": "Sydney"
@@ -1675,7 +1675,7 @@
       "wind_direction_10m": 33.0558357239,
       "wind_gusts_10m": 38.5199966431,
       "visibility": 8600.0,
-      "uv_index": 0.4499999881,
+      "uv_index": 1.5499999523,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 41.0,
       "city": "Sydney"
@@ -1696,7 +1696,7 @@
       "wind_direction_10m": 47.8341789246,
       "wind_gusts_10m": 28.4400005341,
       "visibility": 28480.0,
-      "uv_index": 0.6000000238,
+      "uv_index": 1.4500000477,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 22.0,
       "city": "Sydney"
@@ -2032,7 +2032,7 @@
       "wind_direction_10m": 169.2490844727,
       "wind_gusts_10m": 35.6399993896,
       "visibility": 17120.0,
-      "uv_index": 7.4499998093,
+      "uv_index": 7.4000000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Sydney"
@@ -2053,7 +2053,7 @@
       "wind_direction_10m": 163.4259185791,
       "wind_gusts_10m": 38.5199966431,
       "visibility": 19760.0,
-      "uv_index": 8.8000001907,
+      "uv_index": 8.75,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 1.0,
       "city": "Sydney"
@@ -2452,7 +2452,7 @@
       "wind_direction_10m": 280.3047790527,
       "wind_gusts_10m": 10.4400005341,
       "visibility": 15280.0,
-      "uv_index": 0.5500000119,
+      "uv_index": 0.4499999881,
       "sunshine_duration": 3191.6223144531,
       "precipitation_probability": 0.0,
       "city": "Sydney"
@@ -2473,7 +2473,7 @@
       "wind_direction_10m": 282.0947265625,
       "wind_gusts_10m": 11.5199995041,
       "visibility": 22460.0,
-      "uv_index": 2.0499999523,
+      "uv_index": 1.75,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Sydney"
@@ -2494,7 +2494,7 @@
       "wind_direction_10m": 26.5649852753,
       "wind_gusts_10m": 14.7599992752,
       "visibility": 17920.0,
-      "uv_index": 3.8499999046,
+      "uv_index": 3.5999999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Sydney"
@@ -2536,7 +2536,7 @@
       "wind_direction_10m": 68.875213623,
       "wind_gusts_10m": 23.7599983215,
       "visibility": 8820.0,
-      "uv_index": 7.1999998093,
+      "uv_index": 7.4499998093,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Sydney"
@@ -2557,7 +2557,7 @@
       "wind_direction_10m": 63.4350128174,
       "wind_gusts_10m": 29.1599998474,
       "visibility": 12040.0,
-      "uv_index": 9.3000001907,
+      "uv_index": 8.8999996185,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Sydney"
@@ -2578,7 +2578,7 @@
       "wind_direction_10m": 57.355381012,
       "wind_gusts_10m": 34.9199981689,
       "visibility": 15240.0,
-      "uv_index": 9.6000003815,
+      "uv_index": 9.5,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Sydney"
@@ -2599,7 +2599,7 @@
       "wind_direction_10m": 53.3928337097,
       "wind_gusts_10m": 39.2399978638,
       "visibility": 18460.0,
-      "uv_index": 8.8999996185,
+      "uv_index": 9.3500003815,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Sydney"
@@ -2620,7 +2620,7 @@
       "wind_direction_10m": 51.5321121216,
       "wind_gusts_10m": 40.3199996948,
       "visibility": 21880.0,
-      "uv_index": 7.5,
+      "uv_index": 8.8000001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 3.0,
       "city": "Sydney"
@@ -2641,7 +2641,7 @@
       "wind_direction_10m": 49.2054481506,
       "wind_gusts_10m": 39.9599990845,
       "visibility": 25320.0,
-      "uv_index": 5.6999998093,
+      "uv_index": 7.3000001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 6.0,
       "city": "Sydney"
@@ -2662,7 +2662,7 @@
       "wind_direction_10m": 45.8183746338,
       "wind_gusts_10m": 39.9599990845,
       "visibility": 28740.0,
-      "uv_index": 3.75,
+      "uv_index": 5.3499999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 8.0,
       "city": "Sydney"
@@ -2683,7 +2683,7 @@
       "wind_direction_10m": 38.4910697937,
       "wind_gusts_10m": 41.0399971008,
       "visibility": 28740.0,
-      "uv_index": 1.9500000477,
+      "uv_index": 3.25,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 7.0,
       "city": "Sydney"
@@ -2704,7 +2704,7 @@
       "wind_direction_10m": 31.0495929718,
       "wind_gusts_10m": 42.8399963379,
       "visibility": 28760.0,
-      "uv_index": 0.9499999881,
+      "uv_index": 1.75,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 4.0,
       "city": "Sydney"
@@ -2725,7 +2725,7 @@
       "wind_direction_10m": 24.8093948364,
       "wind_gusts_10m": 43.5600013733,
       "visibility": 28760.0,
-      "uv_index": 0.25,
+      "uv_index": 0.4499999881,
       "sunshine_duration": 2825.2277832031,
       "precipitation_probability": 2.0,
       "city": "Sydney"
@@ -2956,7 +2956,7 @@
       "wind_direction_10m": 339.7750549316,
       "wind_gusts_10m": 27.359998703,
       "visibility": 32440.0,
-      "uv_index": 0.5500000119,
+      "uv_index": 0.6000000238,
       "sunshine_duration": 3153.0795898438,
       "precipitation_probability": 1.0,
       "city": "Sydney"
@@ -2977,7 +2977,7 @@
       "wind_direction_10m": 330.2552185059,
       "wind_gusts_10m": 28.7999992371,
       "visibility": 34240.0,
-      "uv_index": 1.9500000477,
+      "uv_index": 2.0499999523,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Sydney"
@@ -2998,7 +2998,7 @@
       "wind_direction_10m": 321.9809875488,
       "wind_gusts_10m": 30.2399978638,
       "visibility": 36040.0,
-      "uv_index": 3.5499999523,
+      "uv_index": 3.8499999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 1.0,
       "city": "Sydney"
@@ -3019,7 +3019,7 @@
       "wind_direction_10m": 317.7263793945,
       "wind_gusts_10m": 31.6800003052,
       "visibility": 37860.0,
-      "uv_index": 5.1999998093,
+      "uv_index": 5.5,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 3.0,
       "city": "Sydney"
@@ -3040,7 +3040,7 @@
       "wind_direction_10m": 316.5765075684,
       "wind_gusts_10m": 33.1199989319,
       "visibility": 39660.0,
-      "uv_index": 6.6999998093,
+      "uv_index": 7.0,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 6.0,
       "city": "Sydney"
@@ -3061,7 +3061,7 @@
       "wind_direction_10m": 321.1155090332,
       "wind_gusts_10m": 34.5600013733,
       "visibility": 33460.0,
-      "uv_index": 9.4499998093,
+      "uv_index": 8.8000001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 12.0,
       "city": "Sydney"
@@ -3082,7 +3082,7 @@
       "wind_direction_10m": 329.1534729004,
       "wind_gusts_10m": 36.0,
       "visibility": 27240.0,
-      "uv_index": 9.4499998093,
+      "uv_index": 9.25,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 19.0,
       "city": "Sydney"
@@ -3103,7 +3103,7 @@
       "wind_direction_10m": 338.3176574707,
       "wind_gusts_10m": 37.7999992371,
       "visibility": 21040.0,
-      "uv_index": 8.1000003815,
+      "uv_index": 8.9499998093,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 26.0,
       "city": "Sydney"
@@ -3124,7 +3124,7 @@
       "wind_direction_10m": 346.551361084,
       "wind_gusts_10m": 39.2399978638,
       "visibility": 14840.0,
-      "uv_index": 5.3499999046,
+      "uv_index": 8.6000003815,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 33.0,
       "city": "Sydney"
@@ -3145,7 +3145,7 @@
       "wind_direction_10m": 352.6477050781,
       "wind_gusts_10m": 40.6800003052,
       "visibility": 8620.0,
-      "uv_index": 4.0,
+      "uv_index": 6.5999999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 41.0,
       "city": "Sydney"
@@ -3166,7 +3166,7 @@
       "wind_direction_10m": 356.5936279297,
       "wind_gusts_10m": 42.1199989319,
       "visibility": 2420.0,
-      "uv_index": 2.9500000477,
+      "uv_index": 4.25,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 47.0,
       "city": "Sydney"
@@ -3187,7 +3187,7 @@
       "wind_direction_10m": 360.0,
       "wind_gusts_10m": 43.1999969482,
       "visibility": 3880.0,
-      "uv_index": 2.0499999523,
+      "uv_index": 2.0,
       "sunshine_duration": 526.534362793,
       "precipitation_probability": 51.0,
       "city": "Sydney"
@@ -3208,7 +3208,7 @@
       "wind_direction_10m": 11.3098955154,
       "wind_gusts_10m": 43.9199981689,
       "visibility": 5320.0,
-      "uv_index": 1.1000000238,
+      "uv_index": 0.9499999881,
       "sunshine_duration": 0.0,
       "precipitation_probability": 53.0,
       "city": "Sydney"
@@ -3229,7 +3229,7 @@
       "wind_direction_10m": 164.9314575195,
       "wind_gusts_10m": 45.0,
       "visibility": 6780.0,
-      "uv_index": 0.3000000119,
+      "uv_index": 0.25,
       "sunshine_duration": 0.0,
       "precipitation_probability": 55.0,
       "city": "Sydney"
@@ -3460,7 +3460,7 @@
       "wind_direction_10m": 192.0114593506,
       "wind_gusts_10m": 52.1999969482,
       "visibility": 15120.0,
-      "uv_index": 0.150000006,
+      "uv_index": 0.1000000015,
       "sunshine_duration": 3112.7458496094,
       "precipitation_probability": 31.0,
       "city": "Sydney"
@@ -3481,7 +3481,7 @@
       "wind_direction_10m": 190.728805542,
       "wind_gusts_10m": 51.4799995422,
       "visibility": 13820.0,
-      "uv_index": 0.5,
+      "uv_index": 0.25,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 34.0,
       "city": "Sydney"
@@ -3502,7 +3502,7 @@
       "wind_direction_10m": 188.7904663086,
       "wind_gusts_10m": 50.3999977112,
       "visibility": 12500.0,
-      "uv_index": 1.0499999523,
+      "uv_index": 0.5500000119,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 37.0,
       "city": "Sydney"
@@ -3523,7 +3523,7 @@
       "wind_direction_10m": 186.3401031494,
       "wind_gusts_10m": 49.6800003052,
       "visibility": 11200.0,
-      "uv_index": 1.5499999523,
+      "uv_index": 0.8999999762,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 40.0,
       "city": "Sydney"
@@ -3538,7 +3538,7 @@
       "rain_sum": 18.4000015259,
       "wind_speed_10m_max": 43.7459220886,
       "wind_gusts_10m_max": 87.4799957275,
-      "uv_index_max": 5.5500001907,
+      "uv_index_max": 6.5999999046,
       "sunrise": 0,
       "sunset": 0,
       "city": "Sydney"
@@ -3551,7 +3551,7 @@
       "rain_sum": 6.9999995232,
       "wind_speed_10m_max": 34.9872055054,
       "wind_gusts_10m_max": 79.1999969482,
-      "uv_index_max": 5.1500000954,
+      "uv_index_max": 6.8499999046,
       "sunrise": 0,
       "sunset": 0,
       "city": "Sydney"
@@ -3564,7 +3564,7 @@
       "rain_sum": 2.4000000954,
       "wind_speed_10m_max": 19.5670833588,
       "wind_gusts_10m_max": 48.2399978638,
-      "uv_index_max": 8.8500003815,
+      "uv_index_max": 8.75,
       "sunrise": 0,
       "sunset": 0,
       "city": "Sydney"
@@ -3577,7 +3577,7 @@
       "rain_sum": 0.6000000238,
       "wind_speed_10m_max": 18.694021225,
       "wind_gusts_10m_max": 43.5600013733,
-      "uv_index_max": 9.3500003815,
+      "uv_index_max": 8.6999998093,
       "sunrise": 0,
       "sunset": 0,
       "city": "Sydney"
@@ -3603,7 +3603,7 @@
       "rain_sum": 0.0,
       "wind_speed_10m_max": 21.0199623108,
       "wind_gusts_10m_max": 43.5600013733,
-      "uv_index_max": 9.6000003815,
+      "uv_index_max": 9.5,
       "sunrise": 0,
       "sunset": 0,
       "city": "Sydney"
@@ -3616,7 +3616,7 @@
       "rain_sum": 3.6000003815,
       "wind_speed_10m_max": 25.5910377502,
       "wind_gusts_10m_max": 53.2799987793,
-      "uv_index_max": 9.4499998093,
+      "uv_index_max": 9.25,
       "sunrise": 0,
       "sunset": 0,
       "city": "Sydney"
