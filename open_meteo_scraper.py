@@ -193,6 +193,45 @@ def fetch_observations(client, lat: float, lon: float,
     return pd.concat(all_frames, ignore_index=True)
 
 
+def fetch_recent_observations(client, lat: float, lon: float, past_days: int) -> pd.DataFrame:
+    """Fetch recent observations from the Forecast API via `past_days`.
+
+    The Archive API lags ~1 day behind; the Forecast API's own analysis
+    data for `past_days` is updated on every model run, so it stays current
+    to within the hour. `forecast_days=1` is required to include today, so
+    we trim off today's still-future hours afterwards.
+    """
+    responses = api_call_with_rate_limit(
+        client,
+        "https://api.open-meteo.com/v1/forecast",
+        params={
+            "latitude": lat,
+            "longitude": lon,
+            "hourly": HOURLY_VARS,
+            "past_days": past_days,
+            "forecast_days": 1,
+            "timezone": "UTC",
+        },
+    )
+    response = responses[0]
+    hourly = response.Hourly()
+
+    data = {
+        "time": pd.date_range(
+            start=pd.to_datetime(hourly.Time(), unit="s", utc=True),
+            end=pd.to_datetime(hourly.TimeEnd(), unit="s", utc=True),
+            freq=pd.Timedelta(seconds=hourly.Interval()),
+            inclusive="left",
+        )
+    }
+    for i, var in enumerate(HOURLY_VARS):
+        data[var] = hourly.Variables(i).ValuesAsNumpy()
+
+    df = pd.DataFrame(data)
+    now = pd.Timestamp.now(tz="UTC").floor("h")
+    return df[df["time"] <= now].reset_index(drop=True)
+
+
 def fetch_forecast(client, lat: float, lon: float) -> tuple:
     """Fetch forecast data. Returns (hourly_df, daily_df)."""
     forecast_hourly_vars = HOURLY_VARS + FORECAST_EXTRA_HOURLY_VARS
@@ -330,13 +369,17 @@ def main():
 
         last_date = get_last_observation_date(city, OBS_ARCHIVE_DIR)
         if last_date:
-            start_date = last_date
-            print(f"    Resuming from {start_date}")
+            gap_days = (
+                datetime.now(timezone.utc).date()
+                - datetime.strptime(last_date, "%Y-%m-%d").date()
+            ).days + 1
+            gap_days = min(max(gap_days, 1), 92)
+            print(f"    Resuming from {last_date}: fetching last {gap_days} day(s) via Forecast API")
+            obs_df = fetch_recent_observations(client, lat, lon, past_days=gap_days)
         else:
-            start_date = HISTORY_START_DATE
-            print(f"    Full fetch from {start_date}")
+            print(f"    Full historical backfill from {HISTORY_START_DATE}")
+            obs_df = fetch_observations(client, lat, lon, HISTORY_START_DATE, yesterday)
 
-        obs_df = fetch_observations(client, lat, lon, start_date, yesterday)
         if obs_df.empty:
             print(f"    No observation data returned for {city}")
             continue
