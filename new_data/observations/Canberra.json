@@ -698,5 +698,25 @@
     "uv_index":0.0,
     "sunshine_duration":30.9985427856,
     "city":"Canberra"
+  },
+  {
+    "time":1798369200000,
+    "temperature_2m":18.8600006104,
+    "apparent_temperature":19.5514030457,
+    "dew_point_2m":13.0100002289,
+    "relative_humidity_2m":68.8195495605,
+    "precipitation":0.0,
+    "rain":0.0,
+    "snowfall":0.0,
+    "cloud_cover":2.0,
+    "pressure_msl":1016.0,
+    "surface_pressure":951.076171875,
+    "wind_speed_10m":1.7999999523,
+    "wind_direction_10m":306.8699645996,
+    "wind_gusts_10m":10.4400005341,
+    "visibility":39520.0,
+    "uv_index":0.0,
+    "sunshine_duration":0.0,
+    "city":"Canberra"
   }
 ]
