@@ -522,7 +522,7 @@
   {
     "time":1798336800000,
     "temperature_2m":26.2089996338,
-    "apparent_temperature":27.191280365,
+    "apparent_temperature":27.2690200806,
     "dew_point_2m":9.1590003967,
     "relative_humidity_2m":34.1107444763,
     "precipitation":0.0,
@@ -542,7 +542,7 @@
   {
     "time":1798340400000,
     "temperature_2m":27.6090011597,
-    "apparent_temperature":29.1937866211,
+    "apparent_temperature":29.0594596863,
     "dew_point_2m":10.0590000153,
     "relative_humidity_2m":33.3718910217,
     "precipitation":0.0,
@@ -562,7 +562,7 @@
   {
     "time":1798344000000,
     "temperature_2m":27.2590007782,
-    "apparent_temperature":28.6376190186,
+    "apparent_temperature":28.5521469116,
     "dew_point_2m":12.7590007782,
     "relative_humidity_2m":40.725276947,
     "precipitation":0.0,
@@ -582,7 +582,7 @@
   {
     "time":1798347600000,
     "temperature_2m":26.6590003967,
-    "apparent_temperature":27.862487793,
+    "apparent_temperature":27.8880767822,
     "dew_point_2m":13.7590007782,
     "relative_humidity_2m":45.0293960571,
     "precipitation":0.0,
@@ -602,7 +602,7 @@
   {
     "time":1798351200000,
     "temperature_2m":25.9090003967,
-    "apparent_temperature":26.7946853638,
+    "apparent_temperature":26.7746620178,
     "dew_point_2m":13.9590005875,
     "relative_humidity_2m":47.6836128235,
     "precipitation":0.0,
@@ -622,7 +622,7 @@
   {
     "time":1798354800000,
     "temperature_2m":25.3090000153,
-    "apparent_temperature":25.4408111572,
+    "apparent_temperature":25.465511322,
     "dew_point_2m":13.8090000153,
     "relative_humidity_2m":48.9336395264,
     "precipitation":0.0,
@@ -642,7 +642,7 @@
   {
     "time":1798358400000,
     "temperature_2m":24.8090000153,
-    "apparent_temperature":24.0755558014,
+    "apparent_temperature":24.1153488159,
     "dew_point_2m":13.5090007782,
     "relative_humidity_2m":49.4400634766,
     "precipitation":0.0,
@@ -656,6 +656,26 @@
     "wind_gusts_10m":48.9599990845,
     "visibility":52780.0,
     "uv_index":5.6999998093,
+    "sunshine_duration":3600.0,
+    "city":"Perth"
+  },
+  {
+    "time":1798362000000,
+    "temperature_2m":24.0090007782,
+    "apparent_temperature":22.3772182465,
+    "dew_point_2m":13.7090005875,
+    "relative_humidity_2m":52.5453300476,
+    "precipitation":0.0,
+    "rain":0.0,
+    "snowfall":0.0,
+    "cloud_cover":22.0,
+    "pressure_msl":1010.299987793,
+    "surface_pressure":1007.6328735352,
+    "wind_speed_10m":19.4408321381,
+    "wind_direction_10m":216.3394927979,
+    "wind_gusts_10m":46.7999992371,
+    "visibility":48060.0,
+    "uv_index":3.75,
     "sunshine_duration":3600.0,
     "city":"Perth"
   }
