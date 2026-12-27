@@ -678,5 +678,25 @@
     "uv_index":0.5500000119,
     "sunshine_duration":3600.0,
     "city":"Darwin"
+  },
+  {
+    "time":1798365600000,
+    "temperature_2m":28.2700004578,
+    "apparent_temperature":34.7499504089,
+    "dew_point_2m":26.9200000763,
+    "relative_humidity_2m":92.4082183838,
+    "precipitation":0.3000000119,
+    "rain":0.3000000119,
+    "snowfall":0.0,
+    "cloud_cover":80.0,
+    "pressure_msl":1007.799987793,
+    "surface_pressure":1004.4942016602,
+    "wind_speed_10m":10.8194818497,
+    "wind_direction_10m":44.32604599,
+    "wind_gusts_10m":19.0799999237,
+    "visibility":16380.0,
+    "uv_index":0.150000006,
+    "sunshine_duration":1056.0555419922,
+    "city":"Darwin"
   }
 ]
