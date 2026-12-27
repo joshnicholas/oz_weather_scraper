@@ -538,5 +538,25 @@
     "uv_index":8.8999996185,
     "sunshine_duration":3600.0,
     "city":"Adelaide"
+  },
+  {
+    "time":1798340400000,
+    "temperature_2m":24.6875,
+    "apparent_temperature":26.7856788635,
+    "dew_point_2m":13.1374998093,
+    "relative_humidity_2m":48.6088371277,
+    "precipitation":0.0,
+    "rain":0.0,
+    "snowfall":0.0,
+    "cloud_cover":0.0,
+    "pressure_msl":1013.9000244141,
+    "surface_pressure":1008.3359375,
+    "wind_speed_10m":13.1510906219,
+    "wind_direction_10m":239.5742950439,
+    "wind_gusts_10m":37.0799980164,
+    "visibility":57040.0,
+    "uv_index":9.4499998093,
+    "sunshine_duration":3600.0,
+    "city":"Adelaide"
   }
 ]
