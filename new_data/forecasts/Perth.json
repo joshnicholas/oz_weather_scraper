@@ -37,7 +37,7 @@
       "wind_direction_10m": 192.395401001,
       "wind_gusts_10m": 41.7600021362,
       "visibility": 48060.0,
-      "uv_index": 3.4500000477,
+      "uv_index": 2.75,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -58,7 +58,7 @@
       "wind_direction_10m": 204.9047393799,
       "wind_gusts_10m": 41.7600021362,
       "visibility": 52780.0,
-      "uv_index": 6.5500001907,
+      "uv_index": 6.5999999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -226,7 +226,7 @@
       "wind_direction_10m": 206.3720703125,
       "wind_gusts_10m": 55.0799980164,
       "visibility": 48040.0,
-      "uv_index": 2.0,
+      "uv_index": 2.0499999523,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -268,7 +268,7 @@
       "wind_direction_10m": 193.7995147705,
       "wind_gusts_10m": 48.9599990845,
       "visibility": 48040.0,
-      "uv_index": 0.0,
+      "uv_index": 0.0500000007,
       "sunshine_duration": 242.1546325684,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -541,7 +541,7 @@
       "wind_direction_10m": 148.8610839844,
       "wind_gusts_10m": 29.1599998474,
       "visibility": 52760.0,
-      "uv_index": 4.8000001907,
+      "uv_index": 4.75,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -1087,7 +1087,7 @@
       "wind_direction_10m": 114.623550415,
       "wind_gusts_10m": 30.9600009918,
       "visibility": 63340.0,
-      "uv_index": 8.25,
+      "uv_index": 8.3000001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -1150,7 +1150,7 @@
       "wind_direction_10m": 218.6598205566,
       "wind_gusts_10m": 39.9599990845,
       "visibility": 63340.0,
-      "uv_index": 8.9499998093,
+      "uv_index": 9.0,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -1507,7 +1507,7 @@
       "wind_direction_10m": 95.2738113403,
       "wind_gusts_10m": 29.8799991608,
       "visibility": 52740.0,
-      "uv_index": 1.0499999523,
+      "uv_index": 1.1000000238,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -1528,7 +1528,7 @@
       "wind_direction_10m": 93.2704238892,
       "wind_gusts_10m": 31.3199977875,
       "visibility": 52740.0,
-      "uv_index": 2.6500000954,
+      "uv_index": 2.75,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -1612,7 +1612,7 @@
       "wind_direction_10m": 189.865737915,
       "wind_gusts_10m": 25.5599994659,
       "visibility": 63340.0,
-      "uv_index": 9.1000003815,
+      "uv_index": 9.25,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -1633,7 +1633,7 @@
       "wind_direction_10m": 215.7539825439,
       "wind_gusts_10m": 32.3999977112,
       "visibility": 63340.0,
-      "uv_index": 9.4499998093,
+      "uv_index": 9.5,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -1675,7 +1675,7 @@
       "wind_direction_10m": 216.0644683838,
       "wind_gusts_10m": 49.3199996948,
       "visibility": 63580.0,
-      "uv_index": 7.75,
+      "uv_index": 7.8000001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -1759,7 +1759,7 @@
       "wind_direction_10m": 189.6732940674,
       "wind_gusts_10m": 40.6800003052,
       "visibility": 52740.0,
-      "uv_index": 0.6499999762,
+      "uv_index": 0.5500000119,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2074,7 +2074,7 @@
       "wind_direction_10m": 77.0619430542,
       "wind_gusts_10m": 34.2000007629,
       "visibility": 63280.0,
-      "uv_index": 6.6999998093,
+      "uv_index": 6.6500000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2116,7 +2116,7 @@
       "wind_direction_10m": 105.7087020874,
       "wind_gusts_10m": 36.3600006104,
       "visibility": 63120.0,
-      "uv_index": 9.25,
+      "uv_index": 9.1999998093,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2137,7 +2137,7 @@
       "wind_direction_10m": 195.0184173584,
       "wind_gusts_10m": 36.719997406,
       "visibility": 63120.0,
-      "uv_index": 9.5,
+      "uv_index": 9.4499998093,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2158,7 +2158,7 @@
       "wind_direction_10m": 212.5248718262,
       "wind_gusts_10m": 38.1599998474,
       "visibility": 63120.0,
-      "uv_index": 9.0,
+      "uv_index": 8.9499998093,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2179,7 +2179,7 @@
       "wind_direction_10m": 213.6900939941,
       "wind_gusts_10m": 42.4799995422,
       "visibility": 63200.0,
-      "uv_index": 7.75,
+      "uv_index": 7.8000001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2200,7 +2200,7 @@
       "wind_direction_10m": 211.7988739014,
       "wind_gusts_10m": 47.8800010681,
       "visibility": 63260.0,
-      "uv_index": 5.8000001907,
+      "uv_index": 6.0500001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2221,7 +2221,7 @@
       "wind_direction_10m": 206.5649871826,
       "wind_gusts_10m": 51.8399963379,
       "visibility": 63340.0,
-      "uv_index": 3.5,
+      "uv_index": 4.0500001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2242,7 +2242,7 @@
       "wind_direction_10m": 195.0512695312,
       "wind_gusts_10m": 53.2799987793,
       "visibility": 63340.0,
-      "uv_index": 1.75,
+      "uv_index": 2.0999999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2263,7 +2263,7 @@
       "wind_direction_10m": 180.0,
       "wind_gusts_10m": 53.2799987793,
       "visibility": 63360.0,
-      "uv_index": 0.6000000238,
+      "uv_index": 0.6499999762,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2284,7 +2284,7 @@
       "wind_direction_10m": 168.2317352295,
       "wind_gusts_10m": 52.1999969482,
       "visibility": 63360.0,
-      "uv_index": 0.0,
+      "uv_index": 0.0500000007,
       "sunshine_duration": 304.9211730957,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2515,7 +2515,7 @@
       "wind_direction_10m": 108.7118301392,
       "wind_gusts_10m": 28.0799999237,
       "visibility": 63360.0,
-      "uv_index": 1.3500000238,
+      "uv_index": 1.0499999523,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2536,7 +2536,7 @@
       "wind_direction_10m": 102.225112915,
       "wind_gusts_10m": 27.0,
       "visibility": 63360.0,
-      "uv_index": 3.0499999523,
+      "uv_index": 2.7000000477,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2557,7 +2557,7 @@
       "wind_direction_10m": 92.9608764648,
       "wind_gusts_10m": 28.0799999237,
       "visibility": 63280.0,
-      "uv_index": 5.0,
+      "uv_index": 4.9000000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2578,7 +2578,7 @@
       "wind_direction_10m": 81.4164657593,
       "wind_gusts_10m": 30.2399978638,
       "visibility": 63200.0,
-      "uv_index": 6.6500000954,
+      "uv_index": 6.6999998093,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2599,7 +2599,7 @@
       "wind_direction_10m": 64.7223129272,
       "wind_gusts_10m": 33.4799995422,
       "visibility": 63120.0,
-      "uv_index": 8.0,
+      "uv_index": 8.0500001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2620,7 +2620,7 @@
       "wind_direction_10m": 344.0545349121,
       "wind_gusts_10m": 38.1599998474,
       "visibility": 63280.0,
-      "uv_index": 9.4499998093,
+      "uv_index": 9.3000001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2641,7 +2641,7 @@
       "wind_direction_10m": 290.1363830566,
       "wind_gusts_10m": 43.9199981689,
       "visibility": 63420.0,
-      "uv_index": 9.5,
+      "uv_index": 9.3500003815,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2662,7 +2662,7 @@
       "wind_direction_10m": 282.907409668,
       "wind_gusts_10m": 47.5199966431,
       "visibility": 63580.0,
-      "uv_index": 8.8000001907,
+      "uv_index": 8.6499996185,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2683,7 +2683,7 @@
       "wind_direction_10m": 282.778717041,
       "wind_gusts_10m": 47.8800010681,
       "visibility": 59960.0,
-      "uv_index": 7.4499998093,
+      "uv_index": 7.3499999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2725,7 +2725,7 @@
       "wind_direction_10m": 288.1660461426,
       "wind_gusts_10m": 44.2799987793,
       "visibility": 52720.0,
-      "uv_index": 3.9000000954,
+      "uv_index": 3.9500000477,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2746,7 +2746,7 @@
       "wind_direction_10m": 294.5900878906,
       "wind_gusts_10m": 40.6800003052,
       "visibility": 49840.0,
-      "uv_index": 2.0999999046,
+      "uv_index": 2.2000000477,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -2767,7 +2767,7 @@
       "wind_direction_10m": 301.263671875,
       "wind_gusts_10m": 36.0,
       "visibility": 46980.0,
-      "uv_index": 0.75,
+      "uv_index": 0.8000000119,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -3019,7 +3019,7 @@
       "wind_direction_10m": 124.9920959473,
       "wind_gusts_10m": 17.6399993896,
       "visibility": 54540.0,
-      "uv_index": 1.1499999762,
+      "uv_index": 1.25,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -3040,7 +3040,7 @@
       "wind_direction_10m": 136.9749298096,
       "wind_gusts_10m": 16.1999988556,
       "visibility": 52720.0,
-      "uv_index": 2.5999999046,
+      "uv_index": 2.75,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -3061,7 +3061,7 @@
       "wind_direction_10m": 170.5377502441,
       "wind_gusts_10m": 18.0,
       "visibility": 52720.0,
-      "uv_index": 4.4000000954,
+      "uv_index": 4.8499999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -3082,7 +3082,7 @@
       "wind_direction_10m": 210.5791473389,
       "wind_gusts_10m": 22.3199977875,
       "visibility": 52720.0,
-      "uv_index": 5.8499999046,
+      "uv_index": 6.0,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -3103,7 +3103,7 @@
       "wind_direction_10m": 227.9109039307,
       "wind_gusts_10m": 27.7199993134,
       "visibility": 52720.0,
-      "uv_index": 7.0,
+      "uv_index": 6.4000000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -3124,7 +3124,7 @@
       "wind_direction_10m": 236.0408935547,
       "wind_gusts_10m": 33.8399963379,
       "visibility": 52720.0,
-      "uv_index": 8.0500001907,
+      "uv_index": 5.3499999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -3145,7 +3145,7 @@
       "wind_direction_10m": 238.9027557373,
       "wind_gusts_10m": 38.8800010681,
       "visibility": 52720.0,
-      "uv_index": 8.1499996185,
+      "uv_index": 5.25,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -3166,7 +3166,7 @@
       "wind_direction_10m": 239.7436523438,
       "wind_gusts_10m": 42.1199989319,
       "visibility": 52720.0,
-      "uv_index": 7.5999999046,
+      "uv_index": 5.1500000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -3187,7 +3187,7 @@
       "wind_direction_10m": 239.2645874023,
       "wind_gusts_10m": 43.5600013733,
       "visibility": 51280.0,
-      "uv_index": 6.8000001907,
+      "uv_index": 5.25,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -3208,7 +3208,7 @@
       "wind_direction_10m": 237.9946594238,
       "wind_gusts_10m": 43.9199981689,
       "visibility": 49840.0,
-      "uv_index": 5.1500000954,
+      "uv_index": 4.5,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -3250,7 +3250,7 @@
       "wind_direction_10m": 232.5237426758,
       "wind_gusts_10m": 42.4799995422,
       "visibility": 46960.0,
-      "uv_index": 1.6499999762,
+      "uv_index": 2.0499999523,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -3271,7 +3271,7 @@
       "wind_direction_10m": 228.5036315918,
       "wind_gusts_10m": 41.0399971008,
       "visibility": 45520.0,
-      "uv_index": 0.5500000119,
+      "uv_index": 0.8000000119,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -3523,7 +3523,7 @@
       "wind_direction_10m": 155.376449585,
       "wind_gusts_10m": 20.5199985504,
       "visibility": 47940.0,
-      "uv_index": 1.25,
+      "uv_index": 1.2999999523,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Perth"
@@ -3577,7 +3577,7 @@
       "rain_sum": 0.0,
       "wind_speed_10m_max": 21.9489326477,
       "wind_gusts_10m_max": 51.1199989319,
-      "uv_index_max": 9.4499998093,
+      "uv_index_max": 9.5,
       "sunrise": 0,
       "sunset": 0,
       "city": "Perth"
@@ -3590,7 +3590,7 @@
       "rain_sum": 0.0,
       "wind_speed_10m_max": 22.3199977875,
       "wind_gusts_10m_max": 53.2799987793,
-      "uv_index_max": 9.5,
+      "uv_index_max": 9.4499998093,
       "sunrise": 0,
       "sunset": 0,
       "city": "Perth"
@@ -3603,7 +3603,7 @@
       "rain_sum": 0.0,
       "wind_speed_10m_max": 17.9034404755,
       "wind_gusts_10m_max": 47.8800010681,
-      "uv_index_max": 9.5,
+      "uv_index_max": 9.3500003815,
       "sunrise": 0,
       "sunset": 0,
       "city": "Perth"
@@ -3616,7 +3616,7 @@
       "rain_sum": 0.0,
       "wind_speed_10m_max": 15.4967355728,
       "wind_gusts_10m_max": 43.9199981689,
-      "uv_index_max": 8.1499996185,
+      "uv_index_max": 6.4000000954,
       "sunrise": 0,
       "sunset": 0,
       "city": "Perth"
