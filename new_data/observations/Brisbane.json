@@ -738,5 +738,25 @@
     "uv_index":0.0,
     "sunshine_duration":0.0,
     "city":"Brisbane"
+  },
+  {
+    "time":1798462800000,
+    "temperature_2m":24.1650009155,
+    "apparent_temperature":28.7587814331,
+    "dew_point_2m":23.3649997711,
+    "relative_humidity_2m":95.299987793,
+    "precipitation":0.0,
+    "rain":0.0,
+    "snowfall":0.0,
+    "cloud_cover":100.0,
+    "pressure_msl":1016.700012207,
+    "surface_pressure":1013.5518188477,
+    "wind_speed_10m":7.6896028519,
+    "wind_direction_10m":16.3139381409,
+    "wind_gusts_10m":20.8800010681,
+    "visibility":22300.0,
+    "uv_index":0.0,
+    "sunshine_duration":0.0,
+    "city":"Brisbane"
   }
 ]
