@@ -858,7 +858,7 @@
       "visibility": 25240.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 2.0,
+      "precipitation_probability": 7.0,
       "city": "Canberra"
     },
     {
@@ -879,7 +879,7 @@
       "visibility": 40860.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 5.0,
+      "precipitation_probability": 17.0,
       "city": "Canberra"
     },
     {
@@ -900,7 +900,7 @@
       "visibility": 40880.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 6.0,
+      "precipitation_probability": 22.0,
       "city": "Canberra"
     },
     {
@@ -921,7 +921,7 @@
       "visibility": 40880.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 5.0,
+      "precipitation_probability": 17.0,
       "city": "Canberra"
     },
     {
@@ -942,7 +942,7 @@
       "visibility": 37400.0,
       "uv_index": 0.349999994,
       "sunshine_duration": 2875.3601074219,
-      "precipitation_probability": 2.0,
+      "precipitation_probability": 7.0,
       "city": "Canberra"
     },
     {
@@ -1467,7 +1467,7 @@
       "visibility": 37100.0,
       "uv_index": 1.4500000477,
       "sunshine_duration": 3014.1975097656,
-      "precipitation_probability": 2.0,
+      "precipitation_probability": 0.0,
       "city": "Canberra"
     },
     {
@@ -1486,9 +1486,9 @@
       "wind_direction_10m": 57.619342804,
       "wind_gusts_10m": 23.0399990082,
       "visibility": 37080.0,
-      "uv_index": 3.3499999046,
+      "uv_index": 3.1500000954,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 8.0,
+      "precipitation_probability": 2.0,
       "city": "Canberra"
     },
     {
@@ -1507,9 +1507,9 @@
       "wind_direction_10m": 44.9998970032,
       "wind_gusts_10m": 23.3999996185,
       "visibility": 18360.0,
-      "uv_index": 2.9500000477,
+      "uv_index": 4.0,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 16.0,
+      "precipitation_probability": 5.0,
       "city": "Canberra"
     },
     {
@@ -1528,9 +1528,9 @@
       "wind_direction_10m": 33.6901016235,
       "wind_gusts_10m": 22.6800003052,
       "visibility": 9300.0,
-      "uv_index": 2.3499999046,
+      "uv_index": 5.0,
       "sunshine_duration": 1910.9904785156,
-      "precipitation_probability": 25.0,
+      "precipitation_probability": 12.0,
       "city": "Canberra"
     },
     {
@@ -1549,9 +1549,9 @@
       "wind_direction_10m": 33.6901016235,
       "wind_gusts_10m": 21.9599990845,
       "visibility": 13760.0,
-      "uv_index": 2.8499999046,
+      "uv_index": 5.3499999046,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 37.0,
+      "precipitation_probability": 28.0,
       "city": "Canberra"
     },
     {
@@ -1570,9 +1570,9 @@
       "wind_direction_10m": 79.5085830688,
       "wind_gusts_10m": 21.9599990845,
       "visibility": 7600.0,
-      "uv_index": 2.75,
+      "uv_index": 5.6500000954,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 50.0,
+      "precipitation_probability": 48.0,
       "city": "Canberra"
     },
     {
@@ -1591,9 +1591,9 @@
       "wind_direction_10m": 24.6235466003,
       "wind_gusts_10m": 20.1599998474,
       "visibility": 6200.0,
-      "uv_index": 3.9000000954,
+      "uv_index": 9.1499996185,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 59.0,
+      "precipitation_probability": 63.0,
       "city": "Canberra"
     },
     {
@@ -1612,9 +1612,9 @@
       "wind_direction_10m": 36.8699913025,
       "wind_gusts_10m": 24.4799995422,
       "visibility": 13700.0,
-      "uv_index": 3.2000000477,
+      "uv_index": 6.3499999046,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 60.0,
+      "precipitation_probability": 68.0,
       "city": "Canberra"
     },
     {
@@ -1633,9 +1633,9 @@
       "wind_direction_10m": 19.1791057587,
       "wind_gusts_10m": 33.4799995422,
       "visibility": 8940.0,
-      "uv_index": 6.3499999046,
+      "uv_index": 2.9000000954,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 56.0,
+      "precipitation_probability": 68.0,
       "city": "Canberra"
     },
     {
@@ -1654,9 +1654,9 @@
       "wind_direction_10m": 39.4724311829,
       "wind_gusts_10m": 42.4799995422,
       "visibility": 5520.0,
-      "uv_index": 5.6500000954,
+      "uv_index": 3.7000000477,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 53.0,
+      "precipitation_probability": 69.0,
       "city": "Canberra"
     },
     {
@@ -1675,9 +1675,9 @@
       "wind_direction_10m": 33.4078521729,
       "wind_gusts_10m": 37.7999992371,
       "visibility": 5960.0,
-      "uv_index": 3.6500000954,
+      "uv_index": 2.7000000477,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 52.0,
+      "precipitation_probability": 72.0,
       "city": "Canberra"
     },
     {
@@ -1696,9 +1696,9 @@
       "wind_direction_10m": 54.4622383118,
       "wind_gusts_10m": 24.1199989319,
       "visibility": 3820.0,
-      "uv_index": 1.3999999762,
+      "uv_index": 1.0,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 52.0,
+      "precipitation_probability": 76.0,
       "city": "Canberra"
     },
     {
@@ -1717,9 +1717,9 @@
       "wind_direction_10m": 38.5006866455,
       "wind_gusts_10m": 22.6800003052,
       "visibility": 3360.0,
-      "uv_index": 0.349999994,
+      "uv_index": 0.25,
       "sunshine_duration": 2405.5180664062,
-      "precipitation_probability": 53.0,
+      "precipitation_probability": 78.0,
       "city": "Canberra"
     },
     {
@@ -1740,7 +1740,7 @@
       "visibility": 2780.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 58.0,
+      "precipitation_probability": 78.0,
       "city": "Canberra"
     },
     {
@@ -1761,7 +1761,7 @@
       "visibility": 3100.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 65.0,
+      "precipitation_probability": 77.0,
       "city": "Canberra"
     },
     {
@@ -1782,7 +1782,7 @@
       "visibility": 3160.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 69.0,
+      "precipitation_probability": 75.0,
       "city": "Canberra"
     },
     {
@@ -1803,7 +1803,7 @@
       "visibility": 2500.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 69.0,
+      "precipitation_probability": 74.0,
       "city": "Canberra"
     },
     {
@@ -1824,7 +1824,7 @@
       "visibility": 3000.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 65.0,
+      "precipitation_probability": 72.0,
       "city": "Canberra"
     },
     {
@@ -1845,7 +1845,7 @@
       "visibility": 7180.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 59.0,
+      "precipitation_probability": 67.0,
       "city": "Canberra"
     },
     {
@@ -1866,7 +1866,7 @@
       "visibility": 21540.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 49.0,
+      "precipitation_probability": 55.0,
       "city": "Canberra"
     },
     {
@@ -1887,7 +1887,7 @@
       "visibility": 28200.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 36.0,
+      "precipitation_probability": 39.0,
       "city": "Canberra"
     },
     {
@@ -1908,7 +1908,7 @@
       "visibility": 28940.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 24.0,
+      "precipitation_probability": 25.0,
       "city": "Canberra"
     },
     {
@@ -1929,7 +1929,7 @@
       "visibility": 29500.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 15.0,
+      "precipitation_probability": 14.0,
       "city": "Canberra"
     },
     {
@@ -1948,9 +1948,9 @@
       "wind_direction_10m": 170.7067718506,
       "wind_gusts_10m": 22.3199977875,
       "visibility": 33460.0,
-      "uv_index": 0.3000000119,
+      "uv_index": 0.349999994,
       "sunshine_duration": 2791.3718261719,
-      "precipitation_probability": 7.0,
+      "precipitation_probability": 6.0,
       "city": "Canberra"
     },
     {
@@ -1969,9 +1969,9 @@
       "wind_direction_10m": 173.2339172363,
       "wind_gusts_10m": 25.9199981689,
       "visibility": 33420.0,
-      "uv_index": 1.2999999523,
+      "uv_index": 1.5,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 2.0,
+      "precipitation_probability": 0.0,
       "city": "Canberra"
     },
     {
@@ -1990,7 +1990,7 @@
       "wind_direction_10m": 170.3803405762,
       "wind_gusts_10m": 28.4400005341,
       "visibility": 36940.0,
-      "uv_index": 2.9000000954,
+      "uv_index": 3.2999999523,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Canberra"
@@ -2011,7 +2011,7 @@
       "wind_direction_10m": 171.5731201172,
       "wind_gusts_10m": 29.1599998474,
       "visibility": 40340.0,
-      "uv_index": 3.6500000954,
+      "uv_index": 5.3000001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Canberra"
@@ -2032,7 +2032,7 @@
       "wind_direction_10m": 190.4374237061,
       "wind_gusts_10m": 27.7199993134,
       "visibility": 45460.0,
-      "uv_index": 4.4499998093,
+      "uv_index": 7.1500000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Canberra"
@@ -2095,7 +2095,7 @@
       "wind_direction_10m": 291.8014831543,
       "wind_gusts_10m": 19.4400005341,
       "visibility": 50320.0,
-      "uv_index": 9.5,
+      "uv_index": 7.0500001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Canberra"
@@ -2116,9 +2116,9 @@
       "wind_direction_10m": 305.5377502441,
       "wind_gusts_10m": 19.0799999237,
       "visibility": 50340.0,
-      "uv_index": 2.5,
+      "uv_index": 5.9499998093,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 0.0,
+      "precipitation_probability": 1.0,
       "city": "Canberra"
     },
     {
@@ -2137,9 +2137,9 @@
       "wind_direction_10m": 343.8106994629,
       "wind_gusts_10m": 20.5199985504,
       "visibility": 50360.0,
-      "uv_index": 3.0999999046,
+      "uv_index": 7.5,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 0.0,
+      "precipitation_probability": 2.0,
       "city": "Canberra"
     },
     {
@@ -2158,9 +2158,9 @@
       "wind_direction_10m": 346.6074829102,
       "wind_gusts_10m": 23.0399990082,
       "visibility": 45580.0,
-      "uv_index": 5.0,
+      "uv_index": 5.6500000954,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 0.0,
+      "precipitation_probability": 2.0,
       "city": "Canberra"
     },
     {
@@ -2179,9 +2179,9 @@
       "wind_direction_10m": 32.1522712708,
       "wind_gusts_10m": 25.5599994659,
       "visibility": 43800.0,
-      "uv_index": 3.5999999046,
+      "uv_index": 3.3499999046,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 0.0,
+      "precipitation_probability": 2.0,
       "city": "Canberra"
     },
     {
@@ -2200,9 +2200,9 @@
       "wind_direction_10m": 71.8339538574,
       "wind_gusts_10m": 28.7999992371,
       "visibility": 42040.0,
-      "uv_index": 1.8500000238,
+      "uv_index": 1.0499999523,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 0.0,
+      "precipitation_probability": 1.0,
       "city": "Canberra"
     },
     {
@@ -2473,7 +2473,7 @@
       "wind_direction_10m": 70.9743041992,
       "wind_gusts_10m": 16.1999988556,
       "visibility": 32880.0,
-      "uv_index": 1.5,
+      "uv_index": 1.5499999523,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Canberra"
@@ -2515,7 +2515,7 @@
       "wind_direction_10m": 324.4622497559,
       "wind_gusts_10m": 17.2800006866,
       "visibility": 37560.0,
-      "uv_index": 5.3000001907,
+      "uv_index": 5.3499999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Canberra"
@@ -2578,7 +2578,7 @@
       "wind_direction_10m": 319.6355285645,
       "wind_gusts_10m": 21.2399997711,
       "visibility": 46680.0,
-      "uv_index": 9.3999996185,
+      "uv_index": 9.4499998093,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Canberra"
@@ -2599,7 +2599,7 @@
       "wind_direction_10m": 334.2307128906,
       "wind_gusts_10m": 23.3999996185,
       "visibility": 50080.0,
-      "uv_index": 9.5,
+      "uv_index": 9.5500001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Canberra"
@@ -2998,7 +2998,7 @@
       "wind_direction_10m": 11.3098955154,
       "wind_gusts_10m": 14.7599992752,
       "visibility": 23080.0,
-      "uv_index": 3.5499999523,
+      "uv_index": 3.5999999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Canberra"
@@ -3019,7 +3019,7 @@
       "wind_direction_10m": 349.6952209473,
       "wind_gusts_10m": 18.359998703,
       "visibility": 34220.0,
-      "uv_index": 5.3000001907,
+      "uv_index": 5.3499999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Canberra"
@@ -3040,7 +3040,7 @@
       "wind_direction_10m": 339.0754394531,
       "wind_gusts_10m": 21.9599990845,
       "visibility": 45340.0,
-      "uv_index": 6.9000000954,
+      "uv_index": 6.9499998093,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Canberra"
@@ -3061,7 +3061,7 @@
       "wind_direction_10m": 324.3234863281,
       "wind_gusts_10m": 25.9199981689,
       "visibility": 47040.0,
-      "uv_index": 8.6999998093,
+      "uv_index": 8.75,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Canberra"
@@ -3210,7 +3210,7 @@
       "visibility": 50580.0,
       "uv_index": 2.1500000954,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 1.0,
+      "precipitation_probability": 0.0,
       "city": "Canberra"
     },
     {
@@ -3231,7 +3231,7 @@
       "visibility": 50580.0,
       "uv_index": 0.75,
       "sunshine_duration": 3519.5302734375,
-      "precipitation_probability": 1.0,
+      "precipitation_probability": 0.0,
       "city": "Canberra"
     },
     {
@@ -3252,7 +3252,7 @@
       "visibility": 42440.0,
       "uv_index": 0.0,
       "sunshine_duration": 68.748298645,
-      "precipitation_probability": 1.0,
+      "precipitation_probability": 0.0,
       "city": "Canberra"
     },
     {
@@ -3577,7 +3577,7 @@
       "rain_sum": 7.5,
       "wind_speed_10m_max": 15.8563537598,
       "wind_gusts_10m_max": 42.4799995422,
-      "uv_index_max": 6.3499999046,
+      "uv_index_max": 9.1499996185,
       "sunrise": 0,
       "sunset": 0,
       "city": "Canberra"
@@ -3590,7 +3590,7 @@
       "rain_sum": 0.0,
       "wind_speed_10m_max": 15.9226255417,
       "wind_gusts_10m_max": 42.4799995422,
-      "uv_index_max": 9.5,
+      "uv_index_max": 9.3999996185,
       "sunrise": 0,
       "sunset": 0,
       "city": "Canberra"
@@ -3603,7 +3603,7 @@
       "rain_sum": 0.0,
       "wind_speed_10m_max": 12.4616689682,
       "wind_gusts_10m_max": 38.8800010681,
-      "uv_index_max": 9.5,
+      "uv_index_max": 9.5500001907,
       "sunrise": 0,
       "sunset": 0,
       "city": "Canberra"
