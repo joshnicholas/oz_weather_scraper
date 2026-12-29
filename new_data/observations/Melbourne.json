@@ -895,7 +895,7 @@
     "wind_direction_10m":246.0375061035,
     "wind_gusts_10m":36.0,
     "visibility":37780.0,
-    "uv_index":0.150000006,
+    "uv_index":0.1000000015,
     "sunshine_duration":2023.9724121094,
     "city":"Melbourne"
   },
@@ -915,7 +915,7 @@
     "wind_direction_10m":245.501449585,
     "wind_gusts_10m":38.8800010681,
     "visibility":41700.0,
-    "uv_index":0.8999999762,
+    "uv_index":0.4499999881,
     "sunshine_duration":3600.0,
     "city":"Melbourne"
   },
@@ -935,7 +935,27 @@
     "wind_direction_10m":236.8643798828,
     "wind_gusts_10m":39.2399978638,
     "visibility":45320.0,
-    "uv_index":1.2000000477,
+    "uv_index":0.75,
+    "sunshine_duration":3600.0,
+    "city":"Melbourne"
+  },
+  {
+    "time":1798585200000,
+    "temperature_2m":18.577999115,
+    "apparent_temperature":15.996263504,
+    "dew_point_2m":8.8280000687,
+    "relative_humidity_2m":53.0557365417,
+    "precipitation":0.0,
+    "rain":0.0,
+    "snowfall":0.0,
+    "cloud_cover":97.0,
+    "pressure_msl":1010.5,
+    "surface_pressure":1008.2547607422,
+    "wind_speed_10m":15.9865932465,
+    "wind_direction_10m":215.8377380371,
+    "wind_gusts_10m":41.7600021362,
+    "visibility":45300.0,
+    "uv_index":1.8500000238,
     "sunshine_duration":3600.0,
     "city":"Melbourne"
   }
