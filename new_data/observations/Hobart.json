@@ -658,5 +658,25 @@
     "uv_index":2.2999999523,
     "sunshine_duration":3600.0,
     "city":"Hobart"
+  },
+  {
+    "time":1798534800000,
+    "temperature_2m":28.3295001984,
+    "apparent_temperature":27.6003227234,
+    "dew_point_2m":17.4295005798,
+    "relative_humidity_2m":51.6559486389,
+    "precipitation":0.1000000015,
+    "rain":0.1000000015,
+    "snowfall":0.0,
+    "cloud_cover":73.0,
+    "pressure_msl":990.700012207,
+    "surface_pressure":988.345703125,
+    "wind_speed_10m":23.1976642609,
+    "wind_direction_10m":353.3162231445,
+    "wind_gusts_10m":62.2799949646,
+    "visibility":29560.0,
+    "uv_index":0.75,
+    "sunshine_duration":3600.0,
+    "city":"Hobart"
   }
 ]
