@@ -228,7 +228,7 @@
       "visibility": 12080.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 60.0,
+      "precipitation_probability": 61.0,
       "city": "Melbourne"
     },
     {
@@ -291,7 +291,7 @@
       "visibility": 41640.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 4.0,
+      "precipitation_probability": 1.0,
       "city": "Melbourne"
     },
     {
@@ -312,7 +312,7 @@
       "visibility": 41640.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 4.0,
+      "precipitation_probability": 0.0,
       "city": "Melbourne"
     },
     {
@@ -333,7 +333,7 @@
       "visibility": 41620.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 6.0,
+      "precipitation_probability": 0.0,
       "city": "Melbourne"
     },
     {
@@ -354,7 +354,7 @@
       "visibility": 12460.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 10.0,
+      "precipitation_probability": 19.0,
       "city": "Melbourne"
     },
     {
@@ -375,7 +375,7 @@
       "visibility": 9460.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 16.0,
+      "precipitation_probability": 47.0,
       "city": "Melbourne"
     },
     {
@@ -396,7 +396,7 @@
       "visibility": 5720.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 22.0,
+      "precipitation_probability": 69.0,
       "city": "Melbourne"
     },
     {
@@ -417,7 +417,7 @@
       "visibility": 5560.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 26.0,
+      "precipitation_probability": 80.0,
       "city": "Melbourne"
     },
     {
@@ -438,7 +438,7 @@
       "visibility": 6420.0,
       "uv_index": 0.150000006,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 30.0,
+      "precipitation_probability": 85.0,
       "city": "Melbourne"
     },
     {
@@ -457,9 +457,9 @@
       "wind_direction_10m": 196.3896179199,
       "wind_gusts_10m": 18.359998703,
       "visibility": 6160.0,
-      "uv_index": 1.1000000238,
+      "uv_index": 1.1499999762,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 33.0,
+      "precipitation_probability": 86.0,
       "city": "Melbourne"
     },
     {
@@ -478,9 +478,9 @@
       "wind_direction_10m": 193.3925170898,
       "wind_gusts_10m": 21.5999984741,
       "visibility": 7420.0,
-      "uv_index": 2.5999999046,
+      "uv_index": 2.7000000477,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 35.0,
+      "precipitation_probability": 84.0,
       "city": "Melbourne"
     },
     {
@@ -499,9 +499,9 @@
       "wind_direction_10m": 191.1428527832,
       "wind_gusts_10m": 31.3199977875,
       "visibility": 8860.0,
-      "uv_index": 3.0499999523,
+      "uv_index": 3.25,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 37.0,
+      "precipitation_probability": 78.0,
       "city": "Melbourne"
     },
     {
@@ -520,9 +520,9 @@
       "wind_direction_10m": 194.3493652344,
       "wind_gusts_10m": 39.9599990845,
       "visibility": 45220.0,
-      "uv_index": 3.7999999523,
+      "uv_index": 4.0,
       "sunshine_duration": 3586.0141601562,
-      "precipitation_probability": 37.0,
+      "precipitation_probability": 71.0,
       "city": "Melbourne"
     },
     {
@@ -541,9 +541,9 @@
       "wind_direction_10m": 194.4898071289,
       "wind_gusts_10m": 41.7600021362,
       "visibility": 45220.0,
-      "uv_index": 3.5,
+      "uv_index": 2.9000000954,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 36.0,
+      "precipitation_probability": 63.0,
       "city": "Melbourne"
     },
     {
@@ -562,9 +562,9 @@
       "wind_direction_10m": 194.7151184082,
       "wind_gusts_10m": 46.4399986267,
       "visibility": 17740.0,
-      "uv_index": 2.2000000477,
+      "uv_index": 2.0499999523,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 34.0,
+      "precipitation_probability": 53.0,
       "city": "Melbourne"
     },
     {
@@ -583,9 +583,9 @@
       "wind_direction_10m": 198.6001586914,
       "wind_gusts_10m": 49.6800003052,
       "visibility": 24200.0,
-      "uv_index": 3.5999999046,
+      "uv_index": 2.5,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 31.0,
+      "precipitation_probability": 43.0,
       "city": "Melbourne"
     },
     {
@@ -604,9 +604,9 @@
       "wind_direction_10m": 196.0203552246,
       "wind_gusts_10m": 49.3199996948,
       "visibility": 45200.0,
-      "uv_index": 8.25,
+      "uv_index": 7.5999999046,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 24.0,
+      "precipitation_probability": 31.0,
       "city": "Melbourne"
     },
     {
@@ -625,9 +625,9 @@
       "wind_direction_10m": 195.2080993652,
       "wind_gusts_10m": 48.2399978638,
       "visibility": 45200.0,
-      "uv_index": 7.0999999046,
+      "uv_index": 7.0,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 16.0,
+      "precipitation_probability": 19.0,
       "city": "Melbourne"
     },
     {
@@ -688,9 +688,9 @@
       "wind_direction_10m": 193.7908935547,
       "wind_gusts_10m": 48.2399978638,
       "visibility": 45200.0,
-      "uv_index": 2.3499999046,
+      "uv_index": 2.4000000954,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 6.0,
+      "precipitation_probability": 8.0,
       "city": "Melbourne"
     },
     {
@@ -709,9 +709,9 @@
       "wind_direction_10m": 193.1164398193,
       "wind_gusts_10m": 47.8800010681,
       "visibility": 41560.0,
-      "uv_index": 0.8999999762,
+      "uv_index": 0.8500000238,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 6.0,
+      "precipitation_probability": 10.0,
       "city": "Melbourne"
     },
     {
@@ -732,7 +732,7 @@
       "visibility": 27360.0,
       "uv_index": 0.0500000007,
       "sunshine_duration": 762.4650268555,
-      "precipitation_probability": 10.0,
+      "precipitation_probability": 14.0,
       "city": "Melbourne"
     },
     {
@@ -753,7 +753,7 @@
       "visibility": 41560.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 15.0,
+      "precipitation_probability": 20.0,
       "city": "Melbourne"
     },
     {
@@ -774,7 +774,7 @@
       "visibility": 45180.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 18.0,
+      "precipitation_probability": 22.0,
       "city": "Melbourne"
     },
     {
@@ -795,7 +795,7 @@
       "visibility": 41560.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 16.0,
+      "precipitation_probability": 18.0,
       "city": "Melbourne"
     },
     {
@@ -837,7 +837,7 @@
       "visibility": 37640.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 8.0,
+      "precipitation_probability": 6.0,
       "city": "Melbourne"
     },
     {
@@ -858,7 +858,7 @@
       "visibility": 37640.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 7.0,
+      "precipitation_probability": 4.0,
       "city": "Melbourne"
     },
     {
@@ -879,7 +879,7 @@
       "visibility": 37640.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 8.0,
+      "precipitation_probability": 4.0,
       "city": "Melbourne"
     },
     {
@@ -900,7 +900,7 @@
       "visibility": 37640.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 8.0,
+      "precipitation_probability": 4.0,
       "city": "Melbourne"
     },
     {
@@ -921,7 +921,7 @@
       "visibility": 33080.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 6.0,
+      "precipitation_probability": 3.0,
       "city": "Melbourne"
     },
     {
@@ -940,9 +940,9 @@
       "wind_direction_10m": 267.4552612305,
       "wind_gusts_10m": 20.8800010681,
       "visibility": 37620.0,
-      "uv_index": 0.150000006,
+      "uv_index": 0.1000000015,
       "sunshine_duration": 1424.2995605469,
-      "precipitation_probability": 3.0,
+      "precipitation_probability": 2.0,
       "city": "Melbourne"
     },
     {
@@ -961,7 +961,7 @@
       "wind_direction_10m": 262.2349243164,
       "wind_gusts_10m": 20.5199985504,
       "visibility": 37620.0,
-      "uv_index": 0.75,
+      "uv_index": 0.6999999881,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 2.0,
       "city": "Melbourne"
@@ -982,9 +982,9 @@
       "wind_direction_10m": 238.8407592773,
       "wind_gusts_10m": 24.4799995422,
       "visibility": 41520.0,
-      "uv_index": 2.7999999523,
+      "uv_index": 2.75,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 3.0,
+      "precipitation_probability": 2.0,
       "city": "Melbourne"
     },
     {
@@ -1003,9 +1003,9 @@
       "wind_direction_10m": 216.2539215088,
       "wind_gusts_10m": 34.5600013733,
       "visibility": 41520.0,
-      "uv_index": 4.1999998093,
+      "uv_index": 4.25,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 5.0,
+      "precipitation_probability": 3.0,
       "city": "Melbourne"
     },
     {
@@ -1024,9 +1024,9 @@
       "wind_direction_10m": 207.2350616455,
       "wind_gusts_10m": 36.719997406,
       "visibility": 45140.0,
-      "uv_index": 6.1500000954,
+      "uv_index": 6.4499998093,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 6.0,
+      "precipitation_probability": 4.0,
       "city": "Melbourne"
     },
     {
@@ -1045,9 +1045,9 @@
       "wind_direction_10m": 196.9909057617,
       "wind_gusts_10m": 36.3600006104,
       "visibility": 45140.0,
-      "uv_index": 7.5500001907,
+      "uv_index": 7.0,
       "sunshine_duration": 830.979309082,
-      "precipitation_probability": 7.0,
+      "precipitation_probability": 4.0,
       "city": "Melbourne"
     },
     {
@@ -1066,9 +1066,9 @@
       "wind_direction_10m": 196.16456604,
       "wind_gusts_10m": 36.0,
       "visibility": 45120.0,
-      "uv_index": 8.9499998093,
+      "uv_index": 9.0,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 7.0,
+      "precipitation_probability": 4.0,
       "city": "Melbourne"
     },
     {
@@ -1087,9 +1087,9 @@
       "wind_direction_10m": 188.6155700684,
       "wind_gusts_10m": 36.0,
       "visibility": 45120.0,
-      "uv_index": 9.1999998093,
+      "uv_index": 9.1000003815,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 6.0,
+      "precipitation_probability": 4.0,
       "city": "Melbourne"
     },
     {
@@ -1108,9 +1108,9 @@
       "wind_direction_10m": 179.090637207,
       "wind_gusts_10m": 34.5600013733,
       "visibility": 45120.0,
-      "uv_index": 8.8000001907,
+      "uv_index": 8.3999996185,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 4.0,
+      "precipitation_probability": 3.0,
       "city": "Melbourne"
     },
     {
@@ -1131,7 +1131,7 @@
       "visibility": 49840.0,
       "uv_index": 7.75,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 2.0,
+      "precipitation_probability": 1.0,
       "city": "Melbourne"
     },
     {
@@ -1425,7 +1425,7 @@
       "visibility": 25840.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 1.0,
+      "precipitation_probability": 0.0,
       "city": "Melbourne"
     },
     {
@@ -1446,7 +1446,7 @@
       "visibility": 25860.0,
       "uv_index": 0.150000006,
       "sunshine_duration": 2101.4599609375,
-      "precipitation_probability": 2.0,
+      "precipitation_probability": 0.0,
       "city": "Melbourne"
     },
     {
@@ -1465,9 +1465,9 @@
       "wind_direction_10m": 20.2249450684,
       "wind_gusts_10m": 12.9599990845,
       "visibility": 34400.0,
-      "uv_index": 0.75,
+      "uv_index": 0.5,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 2.0,
+      "precipitation_probability": 0.0,
       "city": "Melbourne"
     },
     {
@@ -1486,9 +1486,9 @@
       "wind_direction_10m": 14.03627491,
       "wind_gusts_10m": 14.7599992752,
       "visibility": 36740.0,
-      "uv_index": 1.2999999523,
+      "uv_index": 1.4500000477,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 2.0,
+      "precipitation_probability": 0.0,
       "city": "Melbourne"
     },
     {
@@ -1507,9 +1507,9 @@
       "wind_direction_10m": 26.5649852753,
       "wind_gusts_10m": 15.1199989319,
       "visibility": 41440.0,
-      "uv_index": 2.4000000954,
+      "uv_index": 3.5,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 1.0,
+      "precipitation_probability": 0.0,
       "city": "Melbourne"
     },
     {
@@ -1528,7 +1528,7 @@
       "wind_direction_10m": 201.8014678955,
       "wind_gusts_10m": 14.7599992752,
       "visibility": 45040.0,
-      "uv_index": 6.1999998093,
+      "uv_index": 6.5500001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -1992,7 +1992,7 @@
       "visibility": 21080.0,
       "uv_index": 2.75,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 1.0,
+      "precipitation_probability": 0.0,
       "city": "Melbourne"
     },
     {
@@ -2011,9 +2011,9 @@
       "wind_direction_10m": 232.6959686279,
       "wind_gusts_10m": 19.7999992371,
       "visibility": 20240.0,
-      "uv_index": 4.5999999046,
+      "uv_index": 4.6500000954,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 2.0,
+      "precipitation_probability": 0.0,
       "city": "Melbourne"
     },
     {
@@ -2034,7 +2034,7 @@
       "visibility": 18880.0,
       "uv_index": 6.5,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 2.0,
+      "precipitation_probability": 0.0,
       "city": "Melbourne"
     },
     {
@@ -2055,7 +2055,7 @@
       "visibility": 25480.0,
       "uv_index": 8.0,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 2.0,
+      "precipitation_probability": 0.0,
       "city": "Melbourne"
     },
     {
@@ -2076,7 +2076,7 @@
       "visibility": 49700.0,
       "uv_index": 8.9499998093,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 1.0,
+      "precipitation_probability": 0.0,
       "city": "Melbourne"
     },
     {
@@ -2095,7 +2095,7 @@
       "wind_direction_10m": 154.3232269287,
       "wind_gusts_10m": 37.4399986267,
       "visibility": 49680.0,
-      "uv_index": 9.25,
+      "uv_index": 9.1999998093,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -2370,7 +2370,7 @@
       "visibility": 35500.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 1.0,
+      "precipitation_probability": 0.0,
       "city": "Melbourne"
     },
     {
@@ -2391,7 +2391,7 @@
       "visibility": 33620.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 1.0,
+      "precipitation_probability": 0.0,
       "city": "Melbourne"
     },
     {
@@ -2412,7 +2412,7 @@
       "visibility": 31720.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 2.0,
+      "precipitation_probability": 0.0,
       "city": "Melbourne"
     },
     {
@@ -2433,7 +2433,7 @@
       "visibility": 33180.0,
       "uv_index": 0.0,
       "sunshine_duration": 0.0,
-      "precipitation_probability": 3.0,
+      "precipitation_probability": 0.0,
       "city": "Melbourne"
     },
     {
@@ -2454,7 +2454,7 @@
       "visibility": 34620.0,
       "uv_index": 0.200000003,
       "sunshine_duration": 2003.9770507812,
-      "precipitation_probability": 4.0,
+      "precipitation_probability": 1.0,
       "city": "Melbourne"
     },
     {
@@ -2475,7 +2475,7 @@
       "visibility": 36080.0,
       "uv_index": 1.1499999762,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 4.0,
+      "precipitation_probability": 2.0,
       "city": "Melbourne"
     },
     {
@@ -2496,7 +2496,7 @@
       "visibility": 39020.0,
       "uv_index": 2.75,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 3.0,
+      "precipitation_probability": 4.0,
       "city": "Melbourne"
     },
     {
@@ -2517,7 +2517,7 @@
       "visibility": 41940.0,
       "uv_index": 4.6500000954,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 1.0,
+      "precipitation_probability": 5.0,
       "city": "Melbourne"
     },
     {
@@ -2538,7 +2538,7 @@
       "visibility": 44880.0,
       "uv_index": 6.5,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 0.0,
+      "precipitation_probability": 6.0,
       "city": "Melbourne"
     },
     {
@@ -2559,7 +2559,7 @@
       "visibility": 46460.0,
       "uv_index": 8.0,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 0.0,
+      "precipitation_probability": 5.0,
       "city": "Melbourne"
     },
     {
@@ -2580,7 +2580,7 @@
       "visibility": 48020.0,
       "uv_index": 8.9499998093,
       "sunshine_duration": 3600.0,
-      "precipitation_probability": 0.0,
+      "precipitation_probability": 2.0,
       "city": "Melbourne"
     },
     {
@@ -2683,7 +2683,7 @@
       "wind_direction_10m": 180.6740264893,
       "wind_gusts_10m": 42.8399963379,
       "visibility": 44860.0,
-      "uv_index": 4.3499999046,
+      "uv_index": 4.3000001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -2704,7 +2704,7 @@
       "wind_direction_10m": 181.3803253174,
       "wind_gusts_10m": 42.1199989319,
       "visibility": 44840.0,
-      "uv_index": 2.4500000477,
+      "uv_index": 2.25,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -2725,7 +2725,7 @@
       "wind_direction_10m": 180.7344970703,
       "wind_gusts_10m": 40.6800003052,
       "visibility": 44840.0,
-      "uv_index": 0.9499999881,
+      "uv_index": 0.8000000119,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -2977,7 +2977,7 @@
       "wind_direction_10m": 26.5649852753,
       "wind_gusts_10m": 9.0,
       "visibility": 21740.0,
-      "uv_index": 1.3500000238,
+      "uv_index": 1.3999999762,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -2998,7 +2998,7 @@
       "wind_direction_10m": 161.564956665,
       "wind_gusts_10m": 11.5199995041,
       "visibility": 29420.0,
-      "uv_index": 3.0499999523,
+      "uv_index": 3.1500000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -3019,7 +3019,7 @@
       "wind_direction_10m": 169.6952056885,
       "wind_gusts_10m": 15.1199989319,
       "visibility": 37120.0,
-      "uv_index": 4.75,
+      "uv_index": 4.8499999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -3040,7 +3040,7 @@
       "wind_direction_10m": 174.2895050049,
       "wind_gusts_10m": 19.0799999237,
       "visibility": 44800.0,
-      "uv_index": 6.4000000954,
+      "uv_index": 6.5,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -3124,7 +3124,7 @@
       "wind_direction_10m": 182.0825195312,
       "wind_gusts_10m": 31.6800003052,
       "visibility": 57720.0,
-      "uv_index": 9.0500001907,
+      "uv_index": 8.8999996185,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -3145,7 +3145,7 @@
       "wind_direction_10m": 184.1595611572,
       "wind_gusts_10m": 32.0399971008,
       "visibility": 57680.0,
-      "uv_index": 7.6500000954,
+      "uv_index": 7.75,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -3166,7 +3166,7 @@
       "wind_direction_10m": 186.3401031494,
       "wind_gusts_10m": 32.0399971008,
       "visibility": 57620.0,
-      "uv_index": 5.8000001907,
+      "uv_index": 6.1500000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -3187,7 +3187,7 @@
       "wind_direction_10m": 189.819229126,
       "wind_gusts_10m": 31.6800003052,
       "visibility": 57620.0,
-      "uv_index": 3.6500000954,
+      "uv_index": 4.1999998093,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -3208,7 +3208,7 @@
       "wind_direction_10m": 194.8586578369,
       "wind_gusts_10m": 31.3199977875,
       "visibility": 57600.0,
-      "uv_index": 2.2999999523,
+      "uv_index": 2.7000000477,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -3229,7 +3229,7 @@
       "wind_direction_10m": 200.0953216553,
       "wind_gusts_10m": 29.5199985504,
       "visibility": 57600.0,
-      "uv_index": 1.1499999762,
+      "uv_index": 1.25,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -3460,7 +3460,7 @@
       "wind_direction_10m": 353.9042358398,
       "wind_gusts_10m": 39.9599990845,
       "visibility": 57500.0,
-      "uv_index": 0.150000006,
+      "uv_index": 0.200000003,
       "sunshine_duration": 1900.6507568359,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -3481,7 +3481,7 @@
       "wind_direction_10m": 348.6900939941,
       "wind_gusts_10m": 40.6800003052,
       "visibility": 57480.0,
-      "uv_index": 1.0,
+      "uv_index": 1.3999999762,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -3502,7 +3502,7 @@
       "wind_direction_10m": 343.4125671387,
       "wind_gusts_10m": 41.0399971008,
       "visibility": 57440.0,
-      "uv_index": 2.25,
+      "uv_index": 3.1500000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -3523,7 +3523,7 @@
       "wind_direction_10m": 338.3176574707,
       "wind_gusts_10m": 41.7600021362,
       "visibility": 57420.0,
-      "uv_index": 3.5,
+      "uv_index": 4.8499999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Melbourne"
@@ -3551,7 +3551,7 @@
       "rain_sum": 0.200000003,
       "wind_speed_10m_max": 20.3877296448,
       "wind_gusts_10m_max": 49.6800003052,
-      "uv_index_max": 8.25,
+      "uv_index_max": 7.5999999046,
       "sunrise": 0,
       "sunset": 0,
       "city": "Melbourne"
@@ -3564,7 +3564,7 @@
       "rain_sum": 0.0,
       "wind_speed_10m_max": 13.7661762238,
       "wind_gusts_10m_max": 36.719997406,
-      "uv_index_max": 9.1999998093,
+      "uv_index_max": 9.1000003815,
       "sunrise": 0,
       "sunset": 0,
       "city": "Melbourne"
@@ -3590,7 +3590,7 @@
       "rain_sum": 0.0,
       "wind_speed_10m_max": 16.2638721466,
       "wind_gusts_10m_max": 44.2799987793,
-      "uv_index_max": 9.25,
+      "uv_index_max": 9.1999998093,
       "sunrise": 0,
       "sunset": 0,
       "city": "Melbourne"
