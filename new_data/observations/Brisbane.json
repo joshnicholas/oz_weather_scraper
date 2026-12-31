@@ -515,7 +515,7 @@
     "wind_direction_10m":2.8623456955,
     "wind_gusts_10m":28.0799999237,
     "visibility":45260.0,
-    "uv_index":6.8499999046,
+    "uv_index":8.8000001907,
     "sunshine_duration":3600.0,
     "city":"Brisbane"
   },
@@ -535,7 +535,7 @@
     "wind_direction_10m":20.4099750519,
     "wind_gusts_10m":30.5999984741,
     "visibility":4960.0,
-    "uv_index":9.5500001907,
+    "uv_index":9.4499998093,
     "sunshine_duration":3600.0,
     "city":"Brisbane"
   },
@@ -576,6 +576,26 @@
     "wind_gusts_10m":30.9600009918,
     "visibility":6920.0,
     "uv_index":8.6999998093,
+    "sunshine_duration":3600.0,
+    "city":"Brisbane"
+  },
+  {
+    "time":1798693200000,
+    "temperature_2m":30.765001297,
+    "apparent_temperature":36.5559921265,
+    "dew_point_2m":24.4150009155,
+    "relative_humidity_2m":68.9740447998,
+    "precipitation":0.3000000119,
+    "rain":0.3000000119,
+    "snowfall":0.0,
+    "cloud_cover":24.0,
+    "pressure_msl":1005.299987793,
+    "surface_pressure":1002.2542724609,
+    "wind_speed_10m":9.0287542343,
+    "wind_direction_10m":23.4985866547,
+    "wind_gusts_10m":31.3199977875,
+    "visibility":8820.0,
+    "uv_index":7.0999999046,
     "sunshine_duration":3600.0,
     "city":"Brisbane"
   }
