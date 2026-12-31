@@ -678,5 +678,25 @@
     "uv_index":0.1000000015,
     "sunshine_duration":0.0,
     "city":"Sydney"
+  },
+  {
+    "time":1798711200000,
+    "temperature_2m":19.8874988556,
+    "apparent_temperature":22.3289337158,
+    "dew_point_2m":18.4375,
+    "relative_humidity_2m":91.3615951538,
+    "precipitation":0.5,
+    "rain":0.5,
+    "snowfall":0.0,
+    "cloud_cover":100.0,
+    "pressure_msl":1008.0999755859,
+    "surface_pressure":1002.1273193359,
+    "wind_speed_10m":4.6102495193,
+    "wind_direction_10m":218.6598358154,
+    "wind_gusts_10m":7.5599994659,
+    "visibility":11120.0,
+    "uv_index":0.0,
+    "sunshine_duration":0.0,
+    "city":"Sydney"
   }
 ]
