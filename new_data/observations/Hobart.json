@@ -635,7 +635,7 @@
     "wind_direction_10m":323.1300048828,
     "wind_gusts_10m":12.5999994278,
     "visibility":61140.0,
-    "uv_index":1.3500000238,
+    "uv_index":1.6000000238,
     "sunshine_duration":3600.0,
     "city":"Hobart"
   },
@@ -655,7 +655,7 @@
     "wind_direction_10m":221.1858215332,
     "wind_gusts_10m":10.7999992371,
     "visibility":49440.0,
-    "uv_index":1.1000000238,
+    "uv_index":1.1499999762,
     "sunshine_duration":3600.0,
     "city":"Hobart"
   },
@@ -697,6 +697,26 @@
     "visibility":45020.0,
     "uv_index":0.1000000015,
     "sunshine_duration":1610.1695556641,
+    "city":"Hobart"
+  },
+  {
+    "time":1798714800000,
+    "temperature_2m":13.0295000076,
+    "apparent_temperature":10.9882984161,
+    "dew_point_2m":6.179500103,
+    "relative_humidity_2m":63.141746521,
+    "precipitation":0.0,
+    "rain":0.0,
+    "snowfall":0.0,
+    "cloud_cover":6.0,
+    "pressure_msl":1013.0999755859,
+    "surface_pressure":1010.5642089844,
+    "wind_speed_10m":7.4215898514,
+    "wind_direction_10m":292.8336791992,
+    "wind_gusts_10m":22.3199977875,
+    "visibility":41300.0,
+    "uv_index":0.0,
+    "sunshine_duration":0.0,
     "city":"Hobart"
   }
 ]
