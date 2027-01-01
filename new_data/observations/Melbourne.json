@@ -938,5 +938,25 @@
     "uv_index":2.7000000477,
     "sunshine_duration":3600.0,
     "city":"Melbourne"
+  },
+  {
+    "time":1798844400000,
+    "temperature_2m":18.1779994965,
+    "apparent_temperature":18.1443843842,
+    "dew_point_2m":10.5780000687,
+    "relative_humidity_2m":61.1767845154,
+    "precipitation":0.0,
+    "rain":0.0,
+    "snowfall":0.0,
+    "cloud_cover":50.0,
+    "pressure_msl":1023.0999755859,
+    "surface_pressure":1020.8236083984,
+    "wind_speed_10m":1.484318018,
+    "wind_direction_10m":345.9637145996,
+    "wind_gusts_10m":13.6799993515,
+    "visibility":41440.0,
+    "uv_index":4.6500000954,
+    "sunshine_duration":3600.0,
+    "city":"Melbourne"
   }
 ]
