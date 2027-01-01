@@ -37,7 +37,7 @@
       "wind_direction_10m": 215.3112945557,
       "wind_gusts_10m": 18.0,
       "visibility": 45100.0,
-      "uv_index": 3.5499999523,
+      "uv_index": 1.75,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 5.0,
       "city": "Darwin"
@@ -58,7 +58,7 @@
       "wind_direction_10m": 209.3576507568,
       "wind_gusts_10m": 17.2800006866,
       "visibility": 41420.0,
-      "uv_index": 8.1499996185,
+      "uv_index": 7.9000000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 2.0,
       "city": "Darwin"
@@ -100,7 +100,7 @@
       "wind_direction_10m": 155.556060791,
       "wind_gusts_10m": 20.1599998474,
       "visibility": 10060.0,
-      "uv_index": 9.6000003815,
+      "uv_index": 5.5,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 21.0,
       "city": "Darwin"
@@ -121,7 +121,7 @@
       "wind_direction_10m": 142.3056945801,
       "wind_gusts_10m": 26.2800006866,
       "visibility": 10020.0,
-      "uv_index": 8.6999998093,
+      "uv_index": 9.0500001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 42.0,
       "city": "Darwin"
@@ -142,7 +142,7 @@
       "wind_direction_10m": 146.6592712402,
       "wind_gusts_10m": 27.7199993134,
       "visibility": 6760.0,
-      "uv_index": 6.0,
+      "uv_index": 7.6500000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 61.0,
       "city": "Darwin"
@@ -163,7 +163,7 @@
       "wind_direction_10m": 140.7106170654,
       "wind_gusts_10m": 21.2399997711,
       "visibility": 2460.0,
-      "uv_index": 1.75,
+      "uv_index": 5.4000000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 74.0,
       "city": "Darwin"
@@ -184,7 +184,7 @@
       "wind_direction_10m": 116.1880493164,
       "wind_gusts_10m": 33.4799995422,
       "visibility": 2400.0,
-      "uv_index": 0.5500000119,
+      "uv_index": 3.25,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 84.0,
       "city": "Darwin"
@@ -205,7 +205,7 @@
       "wind_direction_10m": 100.4914245605,
       "wind_gusts_10m": 21.2399997711,
       "visibility": 4980.0,
-      "uv_index": 1.1499999762,
+      "uv_index": 1.3500000238,
       "sunshine_duration": 0.0,
       "precipitation_probability": 90.0,
       "city": "Darwin"
@@ -499,7 +499,7 @@
       "wind_direction_10m": 179.060836792,
       "wind_gusts_10m": 24.8400001526,
       "visibility": 27480.0,
-      "uv_index": 1.6499999762,
+      "uv_index": 1.3500000238,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Darwin"
@@ -520,7 +520,7 @@
       "wind_direction_10m": 177.4362792969,
       "wind_gusts_10m": 28.7999992371,
       "visibility": 40940.0,
-      "uv_index": 3.4000000954,
+      "uv_index": 2.9000000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Darwin"
@@ -541,7 +541,7 @@
       "wind_direction_10m": 165.9637298584,
       "wind_gusts_10m": 28.7999992371,
       "visibility": 40960.0,
-      "uv_index": 5.6500000954,
+      "uv_index": 5.5,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Darwin"
@@ -562,7 +562,7 @@
       "wind_direction_10m": 164.2191772461,
       "wind_gusts_10m": 26.2800006866,
       "visibility": 45280.0,
-      "uv_index": 7.1500000954,
+      "uv_index": 6.8000001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Darwin"
@@ -583,7 +583,7 @@
       "wind_direction_10m": 158.1985321045,
       "wind_gusts_10m": 24.1199989319,
       "visibility": 45280.0,
-      "uv_index": 8.5500001907,
+      "uv_index": 8.5,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 2.0,
       "city": "Darwin"
@@ -604,7 +604,7 @@
       "wind_direction_10m": 121.5042114258,
       "wind_gusts_10m": 19.7999992371,
       "visibility": 49340.0,
-      "uv_index": 9.1499996185,
+      "uv_index": 9.5500001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 6.0,
       "city": "Darwin"
@@ -625,7 +625,7 @@
       "wind_direction_10m": 109.6539154053,
       "wind_gusts_10m": 20.5199985504,
       "visibility": 20340.0,
-      "uv_index": 8.6499996185,
+      "uv_index": 9.0,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 11.0,
       "city": "Darwin"
@@ -646,7 +646,7 @@
       "wind_direction_10m": 4.0855369568,
       "wind_gusts_10m": 16.9199981689,
       "visibility": 45300.0,
-      "uv_index": 7.25,
+      "uv_index": 7.3499999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 16.0,
       "city": "Darwin"
@@ -667,7 +667,7 @@
       "wind_direction_10m": 336.9486694336,
       "wind_gusts_10m": 22.6800003052,
       "visibility": 40980.0,
-      "uv_index": 5.6500000954,
+      "uv_index": 3.75,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 21.0,
       "city": "Darwin"
@@ -709,7 +709,7 @@
       "wind_direction_10m": 298.5513000488,
       "wind_gusts_10m": 27.7199993134,
       "visibility": 27460.0,
-      "uv_index": 1.3999999762,
+      "uv_index": 1.2999999523,
       "sunshine_duration": 0.0,
       "precipitation_probability": 27.0,
       "city": "Darwin"
@@ -1003,7 +1003,7 @@
       "wind_direction_10m": 244.2901000977,
       "wind_gusts_10m": 36.3600006104,
       "visibility": 34520.0,
-      "uv_index": 1.9500000477,
+      "uv_index": 1.8999999762,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 5.0,
       "city": "Darwin"
@@ -1024,7 +1024,7 @@
       "wind_direction_10m": 243.1660308838,
       "wind_gusts_10m": 39.2399978638,
       "visibility": 45420.0,
-      "uv_index": 4.0999999046,
+      "uv_index": 3.9500000477,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 4.0,
       "city": "Darwin"
@@ -1045,7 +1045,7 @@
       "wind_direction_10m": 240.8902435303,
       "wind_gusts_10m": 41.7600021362,
       "visibility": 45420.0,
-      "uv_index": 6.1999998093,
+      "uv_index": 4.4000000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 3.0,
       "city": "Darwin"
@@ -1066,7 +1066,7 @@
       "wind_direction_10m": 246.5014190674,
       "wind_gusts_10m": 42.1199989319,
       "visibility": 49500.0,
-      "uv_index": 8.1000003815,
+      "uv_index": 5.4000000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 2.0,
       "city": "Darwin"
@@ -1087,7 +1087,7 @@
       "wind_direction_10m": 251.221862793,
       "wind_gusts_10m": 43.5600013733,
       "visibility": 49500.0,
-      "uv_index": 9.25,
+      "uv_index": 6.0999999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 4.0,
       "city": "Darwin"
@@ -1108,7 +1108,7 @@
       "wind_direction_10m": 257.9052429199,
       "wind_gusts_10m": 46.7999992371,
       "visibility": 21880.0,
-      "uv_index": 9.6000003815,
+      "uv_index": 9.5500001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 12.0,
       "city": "Darwin"
@@ -1150,7 +1150,7 @@
       "wind_direction_10m": 260.6145629883,
       "wind_gusts_10m": 49.3199996948,
       "visibility": 45460.0,
-      "uv_index": 7.6999998093,
+      "uv_index": 7.6500000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 29.0,
       "city": "Darwin"
@@ -1234,7 +1234,7 @@
       "wind_direction_10m": 269.0122680664,
       "wind_gusts_10m": 42.4799995422,
       "visibility": 41160.0,
-      "uv_index": 0.150000006,
+      "uv_index": 0.200000003,
       "sunshine_duration": 1689.7053222656,
       "precipitation_probability": 15.0,
       "city": "Darwin"
@@ -1486,7 +1486,7 @@
       "wind_direction_10m": 258.4399108887,
       "wind_gusts_10m": 33.8399963379,
       "visibility": 29480.0,
-      "uv_index": 0.200000003,
+      "uv_index": 0.1000000015,
       "sunshine_duration": 2774.3278808594,
       "precipitation_probability": 1.0,
       "city": "Darwin"
@@ -1507,7 +1507,7 @@
       "wind_direction_10m": 258.6900939941,
       "wind_gusts_10m": 38.5199966431,
       "visibility": 22960.0,
-      "uv_index": 1.0,
+      "uv_index": 0.6499999762,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Darwin"
@@ -1549,7 +1549,7 @@
       "wind_direction_10m": 261.1194152832,
       "wind_gusts_10m": 40.6800003052,
       "visibility": 49660.0,
-      "uv_index": 2.5,
+      "uv_index": 6.25,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 9.0,
       "city": "Darwin"
@@ -1570,7 +1570,7 @@
       "wind_direction_10m": 264.232208252,
       "wind_gusts_10m": 41.7600021362,
       "visibility": 30420.0,
-      "uv_index": 4.0,
+      "uv_index": 8.1499996185,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 19.0,
       "city": "Darwin"
@@ -1591,7 +1591,7 @@
       "wind_direction_10m": 267.2208862305,
       "wind_gusts_10m": 43.1999969482,
       "visibility": 6460.0,
-      "uv_index": 8.6999998093,
+      "uv_index": 9.3000001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 29.0,
       "city": "Darwin"
@@ -1633,7 +1633,7 @@
       "wind_direction_10m": 270.0,
       "wind_gusts_10m": 47.5199966431,
       "visibility": 16880.0,
-      "uv_index": 9.0,
+      "uv_index": 8.8500003815,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 51.0,
       "city": "Darwin"
@@ -1654,7 +1654,7 @@
       "wind_direction_10m": 263.2600402832,
       "wind_gusts_10m": 45.3600006104,
       "visibility": 11680.0,
-      "uv_index": 7.3000001907,
+      "uv_index": 7.4000000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 55.0,
       "city": "Darwin"
@@ -1675,7 +1675,7 @@
       "wind_direction_10m": 261.3692932129,
       "wind_gusts_10m": 45.719997406,
       "visibility": 11740.0,
-      "uv_index": 4.25,
+      "uv_index": 5.25,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 49.0,
       "city": "Darwin"
@@ -1696,7 +1696,7 @@
       "wind_direction_10m": 269.0036621094,
       "wind_gusts_10m": 46.4399986267,
       "visibility": 32820.0,
-      "uv_index": 2.9500000477,
+      "uv_index": 3.2999999523,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 37.0,
       "city": "Darwin"
@@ -1717,7 +1717,7 @@
       "wind_direction_10m": 265.763671875,
       "wind_gusts_10m": 45.719997406,
       "visibility": 33520.0,
-      "uv_index": 1.2999999523,
+      "uv_index": 1.3999999762,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 25.0,
       "city": "Darwin"
@@ -1990,7 +1990,7 @@
       "wind_direction_10m": 273.366394043,
       "wind_gusts_10m": 46.0799980164,
       "visibility": 26180.0,
-      "uv_index": 0.400000006,
+      "uv_index": 0.150000006,
       "sunshine_duration": 2740.5703125,
       "precipitation_probability": 0.0,
       "city": "Darwin"
@@ -2011,7 +2011,7 @@
       "wind_direction_10m": 271.4320678711,
       "wind_gusts_10m": 48.2399978638,
       "visibility": 23540.0,
-      "uv_index": 1.8999999762,
+      "uv_index": 0.6000000238,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 0.0,
       "city": "Darwin"
@@ -2032,7 +2032,7 @@
       "wind_direction_10m": 270.0,
       "wind_gusts_10m": 50.0399971008,
       "visibility": 20880.0,
-      "uv_index": 4.0500001907,
+      "uv_index": 2.4500000477,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 2.0,
       "city": "Darwin"
@@ -2053,7 +2053,7 @@
       "wind_direction_10m": 269.0530700684,
       "wind_gusts_10m": 50.7599983215,
       "visibility": 16180.0,
-      "uv_index": 5.9499998093,
+      "uv_index": 4.1500000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 17.0,
       "city": "Darwin"
@@ -2074,7 +2074,7 @@
       "wind_direction_10m": 268.5914001465,
       "wind_gusts_10m": 51.1199989319,
       "visibility": 11460.0,
-      "uv_index": 7.9499998093,
+      "uv_index": 3.9500000477,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 37.0,
       "city": "Darwin"
@@ -2095,7 +2095,7 @@
       "wind_direction_10m": 267.1612548828,
       "wind_gusts_10m": 51.4799995422,
       "visibility": 6760.0,
-      "uv_index": 8.4499998093,
+      "uv_index": 8.75,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 53.0,
       "city": "Darwin"
@@ -2116,7 +2116,7 @@
       "wind_direction_10m": 263.8171691895,
       "wind_gusts_10m": 51.8399963379,
       "visibility": 10600.0,
-      "uv_index": 9.25,
+      "uv_index": 8.6999998093,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 61.0,
       "city": "Darwin"
@@ -2137,7 +2137,7 @@
       "wind_direction_10m": 259.908996582,
       "wind_gusts_10m": 52.1999969482,
       "visibility": 14440.0,
-      "uv_index": 8.25,
+      "uv_index": 8.1000003815,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 64.0,
       "city": "Darwin"
@@ -2158,7 +2158,7 @@
       "wind_direction_10m": 257.7352294922,
       "wind_gusts_10m": 52.1999969482,
       "visibility": 18280.0,
-      "uv_index": 7.4000000954,
+      "uv_index": 6.8499999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 63.0,
       "city": "Darwin"
@@ -2179,7 +2179,7 @@
       "wind_direction_10m": 259.8753967285,
       "wind_gusts_10m": 51.4799995422,
       "visibility": 19820.0,
-      "uv_index": 5.6500000954,
+      "uv_index": 5.0500001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 55.0,
       "city": "Darwin"
@@ -2200,7 +2200,7 @@
       "wind_direction_10m": 264.1844787598,
       "wind_gusts_10m": 50.0399971008,
       "visibility": 21340.0,
-      "uv_index": 3.4500000477,
+      "uv_index": 3.0499999523,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 43.0,
       "city": "Darwin"
@@ -2221,7 +2221,7 @@
       "wind_direction_10m": 268.3634643555,
       "wind_gusts_10m": 48.2399978638,
       "visibility": 22880.0,
-      "uv_index": 1.2999999523,
+      "uv_index": 1.25,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 31.0,
       "city": "Darwin"
@@ -2242,7 +2242,7 @@
       "wind_direction_10m": 269.4490966797,
       "wind_gusts_10m": 45.0,
       "visibility": 26620.0,
-      "uv_index": 0.200000003,
+      "uv_index": 0.150000006,
       "sunshine_duration": 1733.2182617188,
       "precipitation_probability": 19.0,
       "city": "Darwin"
@@ -2494,7 +2494,7 @@
       "wind_direction_10m": 274.0040893555,
       "wind_gusts_10m": 39.9599990845,
       "visibility": 29880.0,
-      "uv_index": 0.5,
+      "uv_index": 0.349999994,
       "sunshine_duration": 2706.6511230469,
       "precipitation_probability": 10.0,
       "city": "Darwin"
@@ -2515,7 +2515,7 @@
       "wind_direction_10m": 275.092010498,
       "wind_gusts_10m": 41.3999977112,
       "visibility": 28680.0,
-      "uv_index": 2.0999999046,
+      "uv_index": 1.6000000238,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 9.0,
       "city": "Darwin"
@@ -2536,7 +2536,7 @@
       "wind_direction_10m": 275.0423583984,
       "wind_gusts_10m": 42.8399963379,
       "visibility": 27460.0,
-      "uv_index": 3.9500000477,
+      "uv_index": 3.8499999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 12.0,
       "city": "Darwin"
@@ -2557,7 +2557,7 @@
       "wind_direction_10m": 273.3996276855,
       "wind_gusts_10m": 43.5600013733,
       "visibility": 19600.0,
-      "uv_index": 6.0,
+      "uv_index": 6.1999998093,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 24.0,
       "city": "Darwin"
@@ -2578,7 +2578,7 @@
       "wind_direction_10m": 271.1573181152,
       "wind_gusts_10m": 44.2799987793,
       "visibility": 11740.0,
-      "uv_index": 7.3499999046,
+      "uv_index": 7.8499999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 41.0,
       "city": "Darwin"
@@ -2599,7 +2599,7 @@
       "wind_direction_10m": 268.8426818848,
       "wind_gusts_10m": 45.0,
       "visibility": 3880.0,
-      "uv_index": 8.1000003815,
+      "uv_index": 8.8500003815,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 55.0,
       "city": "Darwin"
@@ -2641,7 +2641,7 @@
       "wind_direction_10m": 267.5319213867,
       "wind_gusts_10m": 45.719997406,
       "visibility": 31920.0,
-      "uv_index": 7.8499999046,
+      "uv_index": 8.6999998093,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 67.0,
       "city": "Darwin"
@@ -2662,7 +2662,7 @@
       "wind_direction_10m": 264.7100219727,
       "wind_gusts_10m": 45.719997406,
       "visibility": 45940.0,
-      "uv_index": 5.4000000954,
+      "uv_index": 7.3000001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 69.0,
       "city": "Darwin"
@@ -2683,7 +2683,7 @@
       "wind_direction_10m": 246.8013916016,
       "wind_gusts_10m": 46.4399986267,
       "visibility": 31420.0,
-      "uv_index": 2.4500000477,
+      "uv_index": 5.0999999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 69.0,
       "city": "Darwin"
@@ -2704,7 +2704,7 @@
       "wind_direction_10m": 181.1691131592,
       "wind_gusts_10m": 46.7999992371,
       "visibility": 16920.0,
-      "uv_index": 1.0499999523,
+      "uv_index": 3.1500000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 67.0,
       "city": "Darwin"
@@ -2725,7 +2725,7 @@
       "wind_direction_10m": 147.7243804932,
       "wind_gusts_10m": 45.0,
       "visibility": 2400.0,
-      "uv_index": 0.3000000119,
+      "uv_index": 1.3999999762,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 61.0,
       "city": "Darwin"
@@ -2746,7 +2746,7 @@
       "wind_direction_10m": 145.6195983887,
       "wind_gusts_10m": 37.4399986267,
       "visibility": 12100.0,
-      "uv_index": 0.1000000015,
+      "uv_index": 0.150000006,
       "sunshine_duration": 1102.0495605469,
       "precipitation_probability": 48.0,
       "city": "Darwin"
@@ -2998,7 +2998,7 @@
       "wind_direction_10m": 334.9831237793,
       "wind_gusts_10m": 40.6800003052,
       "visibility": 12480.0,
-      "uv_index": 0.400000006,
+      "uv_index": 0.5,
       "sunshine_duration": 2672.6564941406,
       "precipitation_probability": 13.0,
       "city": "Darwin"
@@ -3019,7 +3019,7 @@
       "wind_direction_10m": 357.6141052246,
       "wind_gusts_10m": 41.0399971008,
       "visibility": 7600.0,
-      "uv_index": 1.75,
+      "uv_index": 2.0999999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 12.0,
       "city": "Darwin"
@@ -3040,7 +3040,7 @@
       "wind_direction_10m": 7.1249299049,
       "wind_gusts_10m": 41.3999977112,
       "visibility": 2720.0,
-      "uv_index": 3.5,
+      "uv_index": 3.9000000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 14.0,
       "city": "Darwin"
@@ -3082,7 +3082,7 @@
       "wind_direction_10m": 340.7692260742,
       "wind_gusts_10m": 41.0399971008,
       "visibility": 15500.0,
-      "uv_index": 7.1500000954,
+      "uv_index": 7.0500001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 29.0,
       "city": "Darwin"
@@ -3103,7 +3103,7 @@
       "wind_direction_10m": 315.7637939453,
       "wind_gusts_10m": 40.6800003052,
       "visibility": 21900.0,
-      "uv_index": 8.1999998093,
+      "uv_index": 8.0,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 37.0,
       "city": "Darwin"
@@ -3124,7 +3124,7 @@
       "wind_direction_10m": 298.8106994629,
       "wind_gusts_10m": 39.9599990845,
       "visibility": 28300.0,
-      "uv_index": 9.1999998093,
+      "uv_index": 9.1000003815,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 45.0,
       "city": "Darwin"
@@ -3145,7 +3145,7 @@
       "wind_direction_10m": 289.5159606934,
       "wind_gusts_10m": 39.5999984741,
       "visibility": 34680.0,
-      "uv_index": 8.5500001907,
+      "uv_index": 8.4499998093,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 54.0,
       "city": "Darwin"
@@ -3166,7 +3166,7 @@
       "wind_direction_10m": 285.3616638184,
       "wind_gusts_10m": 39.2399978638,
       "visibility": 41080.0,
-      "uv_index": 7.0500001907,
+      "uv_index": 6.9000000954,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 59.0,
       "city": "Darwin"
@@ -3187,7 +3187,7 @@
       "wind_direction_10m": 283.7490539551,
       "wind_gusts_10m": 39.2399978638,
       "visibility": 40240.0,
-      "uv_index": 4.75,
+      "uv_index": 4.5500001907,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 60.0,
       "city": "Darwin"
@@ -3208,7 +3208,7 @@
       "wind_direction_10m": 282.9946289062,
       "wind_gusts_10m": 39.2399978638,
       "visibility": 39420.0,
-      "uv_index": 2.9500000477,
+      "uv_index": 2.8499999046,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 58.0,
       "city": "Darwin"
@@ -3229,7 +3229,7 @@
       "wind_direction_10m": 282.6001586914,
       "wind_gusts_10m": 39.2399978638,
       "visibility": 38580.0,
-      "uv_index": 1.2999999523,
+      "uv_index": 1.25,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 55.0,
       "city": "Darwin"
@@ -3523,7 +3523,7 @@
       "wind_direction_10m": 277.3995056152,
       "wind_gusts_10m": 35.6399993896,
       "visibility": 24760.0,
-      "uv_index": 2.0,
+      "uv_index": 2.0499999523,
       "sunshine_duration": 3600.0,
       "precipitation_probability": 11.0,
       "city": "Darwin"
@@ -3538,7 +3538,7 @@
       "rain_sum": 4.1000008583,
       "wind_speed_10m_max": 12.2360286713,
       "wind_gusts_10m_max": 33.4799995422,
-      "uv_index_max": 9.6000003815,
+      "uv_index_max": 9.3000001907,
       "sunrise": 0,
       "sunset": 0,
       "city": "Darwin"
@@ -3551,7 +3551,7 @@
       "rain_sum": 0.0,
       "wind_speed_10m_max": 16.5462970734,
       "wind_gusts_10m_max": 36.3600006104,
-      "uv_index_max": 9.1499996185,
+      "uv_index_max": 9.5500001907,
       "sunrise": 0,
       "sunset": 0,
       "city": "Darwin"
@@ -3564,7 +3564,7 @@
       "rain_sum": 0.0,
       "wind_speed_10m_max": 22.6914253235,
       "wind_gusts_10m_max": 49.6800003052,
-      "uv_index_max": 9.6000003815,
+      "uv_index_max": 9.5500001907,
       "sunrise": 0,
       "sunset": 0,
       "city": "Darwin"
@@ -3577,7 +3577,7 @@
       "rain_sum": 0.7000000477,
       "wind_speed_10m_max": 22.623500824,
       "wind_gusts_10m_max": 48.2399978638,
-      "uv_index_max": 9.1000003815,
+      "uv_index_max": 9.3000001907,
       "sunrise": 0,
       "sunset": 0,
       "city": "Darwin"
@@ -3590,7 +3590,7 @@
       "rain_sum": 0.9000000358,
       "wind_speed_10m_max": 21.9666366577,
       "wind_gusts_10m_max": 52.1999969482,
-      "uv_index_max": 9.25,
+      "uv_index_max": 8.75,
       "sunrise": 0,
       "sunset": 0,
       "city": "Darwin"
@@ -3616,7 +3616,7 @@
       "rain_sum": 0.8000000119,
       "wind_speed_10m_max": 17.4191265106,
       "wind_gusts_10m_max": 41.3999977112,
-      "uv_index_max": 9.1999998093,
+      "uv_index_max": 9.1000003815,
       "sunrise": 0,
       "sunset": 0,
       "city": "Darwin"
