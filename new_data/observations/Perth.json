@@ -595,7 +595,27 @@
     "wind_direction_10m":60.2552070618,
     "wind_gusts_10m":36.719997406,
     "visibility":62900.0,
-    "uv_index":9.5,
+    "uv_index":9.4499998093,
+    "sunshine_duration":3600.0,
+    "city":"Perth"
+  },
+  {
+    "time":1798869600000,
+    "temperature_2m":40.6090011597,
+    "apparent_temperature":41.9622650146,
+    "dew_point_2m":6.3090000153,
+    "relative_humidity_2m":12.5260229111,
+    "precipitation":0.0,
+    "rain":0.0,
+    "snowfall":0.0,
+    "cloud_cover":9.0,
+    "pressure_msl":1009.5999755859,
+    "surface_pressure":1007.0755004883,
+    "wind_speed_10m":5.5216302872,
+    "wind_direction_10m":250.9743041992,
+    "wind_gusts_10m":33.8399963379,
+    "visibility":63140.0,
+    "uv_index":9.0,
     "sunshine_duration":3600.0,
     "city":"Perth"
   }
